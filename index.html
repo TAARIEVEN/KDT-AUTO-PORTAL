@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    <title>KDT Prestige Auto Internal Portal</title>
+    <title>KDT Prestige Auto | Official Automotive Workshop</title>
     
     <!-- PWA & iOS App Meta Tags -->
     <link rel="manifest" href="manifest.json">
@@ -170,8 +170,115 @@
         }
     </style>
 
+<!-- KDT WELCOME / PUBLIC-MANAGEMENT / SOCIAL HUB DESIGN -->
+<style id="kdt-premium-roles-style">
+:root{--kdt-night:#0b111b;--kdt-race:#d42130;--kdt-gold:#eabf65}
+#kdt-entry,#kdt-boot {position:fixed;inset:0;z-index:150;overflow-y:auto;display:grid;place-items:center;padding:22px 14px;background:radial-gradient(circle at 76% 17%,rgba(229,41,59,.28),transparent 34%),radial-gradient(circle at 15% 90%,rgba(239,171,69,.10),transparent 36%),#090e18;color:#fff}
+#kdt-entry:before,#kdt-boot:before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.18;background:repeating-conic-gradient(#fff 0% 25%,transparent 0% 50%) 0 0 / 48px 48px;mask-image:linear-gradient(to bottom,#000,transparent 46%)}
+#kdt-entry .entry-wrap{position:relative;width:min(94vw,520px);padding:clamp(20px,5vw,34px);border-radius:28px;border:1px solid rgba(255,255,255,.17);background:linear-gradient(140deg,rgba(31,42,60,.96),rgba(9,15,27,.97));box-shadow:0 32px 90px rgba(0,0,0,.55);text-align:center}
+.kdt-role-brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:14px}
+.kdt-role-brand img,.kdt-boot-logo{object-fit:contain;background:white;border:3px solid rgba(255,255,255,.5);box-shadow:0 12px 35px rgba(0,0,0,.25)}
+.kdt-role-brand img{width:68px;height:68px;border-radius:20px;padding:5px}
+.kdt-overline{text-transform:uppercase;letter-spacing:3px;font-size:10px;font-weight:900;color:#f2ba75}
+#kdt-entry h2{font-size:clamp(23px,5vw,35px);line-height:1.13;letter-spacing:-.6px;font-weight:950;margin:8px 0 12px}
+#kdt-entry p{font-size:13px;line-height:1.75;color:#bec8d8}
+.kdt-role-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.kdt-role-btn{min-width:0;text-align:left;padding:18px 16px;border:1px solid rgba(255,255,255,.18);border-radius:18px;color:white;background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.04));transition:transform .2s,background .2s,border-color .2s;cursor:pointer}
+.kdt-role-btn:hover,.kdt-role-btn:focus-visible{transform:translateY(-3px);border-color:#fa3448;background:rgba(207,38,55,.22);outline:none}
+.kdt-role-btn i{font-size:21px;color:#ff5b6b;margin-bottom:12px;display:block}.kdt-role-btn b{font-size:16px;display:block}.kdt-role-btn small{font-size:11px;line-height:1.6;display:block;color:#b6c4d5;margin-top:6px}
+#kdt-mgmt-panel{margin-top:18px;text-align:left}.kdt-role-field{width:100%;padding:13px 15px;color:#122037;background:#fff;border:2px solid #aab5c3;border-radius:13px;font-size:16px}
+.kdt-entry-action{width:100%;padding:13px 16px;border-radius:13px;font-weight:900;background:#e12638;color:white;margin-top:12px;cursor:pointer}
+.kdt-role-back{background:none;color:#c8d1df;font-weight:700;font-size:12px;padding:10px;cursor:pointer}
+.kdt-entry-foot{display:flex;justify-content:center;gap:16px;align-items:center;flex-wrap:wrap;margin-top:14px;font-size:11px;color:#bac5d3}
+#kdt-boot[hidden],#kdt-entry[hidden]{display:none!important}
+#kdt-boot{text-align:center;z-index:160}
+.kdt-boot-rim{border:2px solid rgba(239,71,87,.42);width:150px;height:150px;display:grid;place-items:center;margin:0 auto 20px;border-radius:50%;box-shadow:0 0 0 12px rgba(229,38,60,.07),0 0 70px rgba(235,42,64,.35);animation:kdt-pulse 1.2s ease-in-out infinite}
+.kdt-boot-logo{width:112px;height:112px;padding:10px;border-radius:25px;animation:kdt-logo-zoom 2s cubic-bezier(.24,.71,.32,1) both}
+.kdt-boot-progress{height:5px;background:#253043;border-radius:12px;overflow:hidden;width:min(72vw,270px);margin:19px auto}.kdt-boot-progress span{display:block;width:100%;height:100%;transform-origin:left;background:linear-gradient(90deg,#d11828,#f7c76b);animation:kdt-boot-load 2s linear forwards}
+@keyframes kdt-boot-load{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes kdt-logo-zoom{0%{transform:scale(.65) rotate(-10deg);opacity:.4}55%{transform:scale(1.07);opacity:1}100%{transform:scale(1)}}
+@keyframes kdt-pulse{50%{box-shadow:0 0 0 20px rgba(229,38,60,.02),0 0 90px rgba(235,42,64,.5)}}
+body.kdt-public #nav-btn-edoc,body.kdt-public #top-action-buttons,body.kdt-public [data-kdt-admin],body.kdt-public .kdt-admin-only{display:none!important}
+#kdt-mode-button{border:1px solid #e2e8f0;border-radius:999px;padding:6px 9px;background:#f8fafc;color:#334155;font-size:10px;font-weight:900;line-height:1.1;white-space:nowrap;cursor:pointer}
+#kdt-mode-button:hover{background:#fee2e2;color:#991b1b}
+#kdt-social-panel{position:relative;overflow:hidden;border-radius:23px;padding:clamp(18px,4vw,28px);color:#fff;background:linear-gradient(122deg,#17253b,#111824 70%);border:1px solid #334155;box-shadow:0 15px 34px rgba(0,0,0,.22)}
+#kdt-social-panel:before{content:'';position:absolute;right:-5px;top:0;height:100%;width:165px;opacity:.09;pointer-events:none;background:repeating-conic-gradient(#fff 0 25%,transparent 0 50%) 0 0 / 30px 30px;transform:skewX(-18deg)}
+.kdt-social-heading{position:relative;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+#kdt-social-grid{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:13px}
+.kdt-social-tile{display:flex;gap:12px;align-items:center;text-decoration:none!important;min-width:0;border:1px solid #3d4a60;background:#202c40;padding:12px;border-radius:16px;color:#fff!important;transition:transform .2s,border-color .2s}
+.kdt-social-tile:hover,.kdt-social-tile:focus-visible{transform:translateY(-3px);border-color:#ed5263;outline:none}
+.kdt-social-tile img{width:49px;height:49px;flex-shrink:0;object-fit:cover;border-radius:13px;background:#fff}
+.kdt-social-tile i{width:49px;height:49px;flex-shrink:0;display:grid;place-items:center;border-radius:13px;background:#e12c3e;font-size:22px}
+.kdt-social-tile span{min-width:0;flex:1}.kdt-social-tile b{display:block;font-size:13px;overflow-wrap:anywhere}.kdt-social-tile small{display:block;color:#a6b8d2;font-size:10px;margin-top:3px}
+.kdt-social-admin-btn{background:#f9fafb;color:#102137;padding:10px 14px;border-radius:12px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap}
+#kdt-social-modal{position:fixed;inset:0;z-index:110;display:none;overflow-y:auto;background:rgba(6,12,22,.85);backdrop-filter:blur(9px);padding:20px 12px}
+#kdt-social-modal.kdt-open{display:flex;align-items:flex-start;justify-content:center}
+#kdt-social-modal .social-dialog{width:min(95vw,610px);margin:auto;padding:clamp(17px,4vw,28px);border-radius:22px;color:#162338;background:#fff;box-shadow:0 25px 80px #0008}
+.kdt-form-label{display:block;font-size:11px;font-weight:900;color:#475569;margin-bottom:5px}
+.kdt-form-input{width:100%;border:1px solid #cbd5e1;border-radius:12px;background:#f8fafc;padding:12px;font-size:13px;color:#14223c;min-width:0}
+.kdt-social-listrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:10px 0;border-bottom:1px solid #e2e8f0}
+.kdt-social-listrow b{overflow-wrap:anywhere;font-size:12px}
+.kdt-social-listrow button{padding:7px 11px;border-radius:8px;font-weight:900;font-size:11px;cursor:pointer}
+#kdt-social-preview{max-width:60px;max-height:60px;object-fit:contain;border-radius:12px}
+@media(max-width:500px){.kdt-role-options{grid-template-columns:1fr}.kdt-role-btn{display:grid;grid-template-columns:35px 1fr;align-items:center;gap:0 10px;padding:13px 16px}.kdt-role-btn i{grid-row:span 2;margin:0}.kdt-role-btn small{margin-top:2px}#kdt-entry .entry-wrap{border-radius:20px}#kdt-mode-button{max-width:98px;white-space:normal;font-size:9px;padding:5px}.kdt-social-heading{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.kdt-boot-logo,.kdt-boot-rim,.kdt-boot-progress span{animation:none!important}.kdt-boot-progress span{transform:none}}
+
+/* Robust layout even when Tailwind CDN is temporarily unavailable. */
+#kdt-entry,#kdt-boot,#kdt-entry *,#kdt-boot *,#kdt-social-modal,#kdt-social-modal *,#kdt-social-panel,#kdt-social-panel *{box-sizing:border-box}
+#kdt-entry .entry-wrap{width:min(calc(100vw - 28px),520px);max-width:100%;}
+#kdt-entry p,#kdt-social-modal p{overflow-wrap:anywhere}
+.kdt-role-brand{min-width:0}
+body.kdt-public{background:radial-gradient(circle at 95% 8%,#6e1727 0,#10182a 34%,#0a101c 86%)!important;animation:none!important}
+body.kdt-public #module-apm>div:not(#kdt-social-panel):not(#kdt-public-hero),body.kdt-public #module-contact>div,body.kdt-public #module-gallery>div,body.kdt-public #module-staffs>div{border-radius:25px;box-shadow:0 20px 64px #060b14aa;border-color:#e5e7eb;background:linear-gradient(165deg,#fff,#f7f9fc)}
+body.kdt-public header{border-bottom:3px solid #e22b3e;box-shadow:0 6px 28px #0003}
+body.kdt-public nav{border-top:2px solid #e93546;box-shadow:0 -10px 30px #04070c5e}
+body.kdt-public #nav-btn-apm,body.kdt-public #nav-btn-gallery,body.kdt-public #nav-btn-contact,body.kdt-public #nav-btn-staffs{min-width:0}
+#kdt-public-hero{position:relative;display:none;isolation:isolate;overflow:hidden;border-radius:24px;color:white;padding:clamp(26px,6vw,46px);background:linear-gradient(108deg,#0e1626,#252b39 65%,#3e1321);box-shadow:0 22px 44px #0007;border:1px solid #6f3543}
+#kdt-public-hero:before{content:'';position:absolute;inset:0 0 0 auto;width:46%;opacity:.14;transform:skewX(-12deg) translateX(13%);z-index:-1;background:repeating-conic-gradient(#fff 0 25%,transparent 0 50%) 0 0/36px 36px}
+body.kdt-public #kdt-public-hero{display:block!important}
+#kdt-public-hero h2{font-size:clamp(28px,6vw,46px);line-height:1.05;font-weight:950;max-width:600px;letter-spacing:-1.1px;margin:10px 0 15px}
+#kdt-public-hero p{font-size:13px;line-height:1.8;color:#d9e1ec;max-width:510px}
+.kdt-hero-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.kdt-hero-actions button{padding:12px 18px;border-radius:13px;font-weight:900;font-size:12px;cursor:pointer}
+.kdt-hero-actions button:first-child{background:#e72a3e;color:white}.kdt-hero-actions button:last-child{border:1px solid #758295;color:white;background:#ffffff11}
+@media(max-width:500px){#kdt-public-hero{padding:25px 20px}.kdt-hero-actions button{flex:1 1 130px}}
+
+@media(max-width:500px){
+ header>.max-w-7xl{padding-left:8px!important;padding-right:8px!important;gap:5px!important}
+ #header-icon-box{width:34px!important;height:34px!important;flex-shrink:0}
+ header h1{font-size:12px!important;letter-spacing:-.5px!important;line-height:1.1!important}
+ #header-subtitle{font-size:8px!important;letter-spacing:0!important}
+ #kdt-mode-button{max-width:86px!important;font-size:8px!important;flex-shrink:0}
+ body.kdt-public #nav-btn-apm,body.kdt-public #nav-btn-gallery,body.kdt-public #nav-btn-contact,body.kdt-public #nav-btn-staffs{padding-left:2px!important;padding-right:2px!important}
+}
+</style>
 </head>
-<body class="antialiased selection:bg-red-600 selection:text-white">
+<body class="antialiased selection:bg-red-600 selection:text-white kdt-role-unset">
+<!-- KDT ROLE ENTRANCE: available on web and installed PWA -->
+<div id="kdt-entry" role="dialog" aria-modal="true" aria-label="Choose your KDT Prestige Auto access mode">
+  <div class="entry-wrap">
+    <div class="kdt-role-brand"><img src="logo_kdt.jpg" alt="KDT workshop logo" onerror="this.style.display='none'"><div style="text-align:left"><div class="kdt-overline">Official Workshop Portal</div><strong style="font-weight:950;letter-spacing:1px">KDT PRESTIGE AUTO</strong></div></div>
+    <div class="kdt-overline">Welcome to the Pit Lane</div>
+    <h2>Driven by Precision.<br><span style="color:#fa5162">Built for You.</span></h2>
+    <p>Discover premium automotive care in Johor. Choose how you'd like to enter the workshop experience.</p>
+    <div id="kdt-entry-options" class="kdt-role-options">
+      <button class="kdt-role-btn" type="button" onclick="kdtChooseUser()"><i class="fa-solid fa-car-side"></i><b>USER</b><small>Explore Home, Gallery, Contact &amp; Staffs.</small></button>
+      <button class="kdt-role-btn" type="button" onclick="kdtShowManagementLogin()"><i class="fa-solid fa-shield-halved"></i><b>MANAGEMENT</b><small>Full workshop tools, edits and stock control.</small></button>
+    </div>
+    <form id="kdt-mgmt-panel" hidden onsubmit="kdtManagementSignIn(event)">
+      <label for="kdt-mgmt-password" style="font-size:12px;font-weight:900;display:block;margin-bottom:7px">Management password</label>
+      <input id="kdt-mgmt-password" class="kdt-role-field" type="password" placeholder="Enter management password" autocomplete="off" required>
+      <p id="kdt-mgmt-error" role="alert" style="color:#fda4af;font-size:12px;display:none">Incorrect password. Please try again.</p>
+      <button class="kdt-entry-action" type="submit"><i class="fa-solid fa-lock-open"></i> Unlock Management</button>
+      <button class="kdt-role-back" type="button" onclick="kdtBackToChoices()">← Back to mode selection</button>
+    </form>
+    <div class="kdt-entry-foot"><label style="display:flex;align-items:center;gap:6px;cursor:pointer"><input id="kdt-intro-sound" type="checkbox" checked> 2-second welcome sound</label><span>Johor • Malaysia</span></div>
+  </div>
+</div>
+<div id="kdt-boot" hidden role="status" aria-live="polite" aria-label="Launching KDT Prestige Auto">
+  <div><div class="kdt-boot-rim"><img class="kdt-boot-logo" src="logo_kdt.jpg" alt="KDT Prestige Auto" onerror="this.style.display='none'"></div><div class="kdt-overline">Igniting Excellence</div><h2 style="font-size:25px;font-weight:950;margin-top:8px">KDT PRESTIGE AUTO</h2><p style="font-size:12px;color:#aebad0">STARTING YOUR EXPERIENCE...</p><div class="kdt-boot-progress"><span></span></div></div>
+</div>
+
 
   
 
@@ -214,6 +321,7 @@
                 </div>
             </div>
 
+            <button id="kdt-mode-button" onclick="kdtChangeRole()" type="button" title="Switch between visitor and management" style="display:none"><i class="fa-solid fa-right-left"></i> <span id="kdt-mode-label">MODE</span></button>
             <div id="top-action-buttons" class="flex items-center gap-2">
                 <button onclick="handleCloudSave()" class="px-3 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-xs transition shadow flex items-center gap-1.5">
                     <i class="fa-solid fa-cloud-arrow-up"></i> <span class="hidden sm:inline">Save to DB</span>
@@ -814,9 +922,9 @@
             <p class="text-xs text-slate-500 mt-1">Monthly engine oil, oil filters and other workshop stock.</p>
           </div>
           <div class="flex flex-wrap gap-2">
-            <button type="button" onclick="openInventoryForm()" class="px-3 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold flex items-center gap-2"><i class="fa-solid fa-plus"></i> Add New Inventory Item</button>
-            <button type="button" onclick="addInventoryCategory()" class="px-3 py-2.5 bg-white hover:bg-emerald-50 border border-emerald-300 text-emerald-800 rounded-xl text-xs font-bold flex items-center gap-2"><i class="fa-solid fa-folder-plus"></i> Add Category</button>
-            <button type="button" onclick="exportInventoryPDF()" class="px-3 py-2.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold flex items-center gap-2"><i class="fa-solid fa-file-pdf"></i> Print / Download PDF</button>
+            <button data-kdt-admin type="button" onclick="openInventoryForm()" class="px-3 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold flex items-center gap-2"><i class="fa-solid fa-plus"></i> Add New Inventory Item</button>
+            <button data-kdt-admin type="button" onclick="addInventoryCategory()" class="px-3 py-2.5 bg-white hover:bg-emerald-50 border border-emerald-300 text-emerald-800 rounded-xl text-xs font-bold flex items-center gap-2"><i class="fa-solid fa-folder-plus"></i> Add Category</button>
+            <button data-kdt-admin type="button" onclick="exportInventoryPDF()" class="px-3 py-2.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold flex items-center gap-2"><i class="fa-solid fa-file-pdf"></i> Print / Download PDF</button>
           </div>
         </div>
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
@@ -879,6 +987,12 @@
 
 <!-- ================= MODULE 1: ABOUT APM ================= -->
     <section id="module-apm" class="max-w-4xl mx-auto p-4 sm:p-6 space-y-6">
+      <div id="kdt-public-hero">
+       <div class="kdt-overline" style="color:#ff9e72"><i class="fa-solid fa-flag-checkered"></i> WELCOME TO KDT PRESTIGE AUTO</div>
+       <h2>Precision care.<br><span style="color:#ff4f66">Every drive.</span></h2>
+       <p>Quality automotive servicing, maintenance and professional workshop care in Iskandar Puteri, Johor. Explore our work or get in touch to arrange a visit.</p>
+       <div class="kdt-hero-actions"><button type="button" onclick="switchModule('gallery')"><i class="fa-solid fa-images"></i> Explore Gallery</button><button type="button" onclick="switchModule('contact')"><i class="fa-solid fa-calendar-check"></i> Contact Workshop</button></div>
+      </div>
         <div class="bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-xl text-center space-y-6 relative overflow-hidden">
             
             <!-- Decorative Accent Glow Background -->
@@ -914,7 +1028,7 @@
                 </div>
                 <!-- Edit Banner Button -->
                 <div class="flex justify-end">
-                    <button onclick="openApBannerGate()" class="px-3 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-bold text-[11px] shadow transition flex items-center gap-1.5">
+                    <button data-kdt-admin onclick="openApBannerGate()" class="px-3 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-bold text-[11px] shadow transition flex items-center gap-1.5">
                         <i class="fa-solid fa-pen-to-square text-red-500"></i> Edit Homepage Banner
                     </button>
                 </div>
@@ -946,6 +1060,14 @@
             </div>
 
         </div>
+    <!-- Social media directory shared by visitors and management -->
+    <div id="kdt-social-panel">
+      <div class="kdt-social-heading">
+        <div><span class="kdt-overline">Connect with the Workshop</span><h3 style="font-size:21px;font-weight:950;margin:6px 0 2px">FOLLOW THE KDT JOURNEY</h3><p style="font-size:12px;color:#b7c7da">Updates, service highlights and our official channels.</p></div>
+        <button class="kdt-social-admin-btn" data-kdt-admin type="button" onclick="kdtOpenSocialManager()"><i class="fa-solid fa-plus-circle"></i> Manage Social Links</button>
+      </div>
+      <div id="kdt-social-grid" aria-live="polite"><p style="color:#bbcadb;font-size:12px">Loading social channels...</p></div>
+    </div>
     </section>
 
     <!-- ================= PLACEHOLDER MODULES FOR GALLERY, CONTACT, STAFFS ================= -->
@@ -961,7 +1083,7 @@
                     Meet our certified specialists and professional tuning mechanics.
                 </p>
                 <div class="pt-2">
-                    <button onclick="openStaffGate()" class="px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-xl font-bold text-xs shadow transition inline-flex items-center gap-2">
+                    <button data-kdt-admin onclick="openStaffGate()" class="px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-xl font-bold text-xs shadow transition inline-flex items-center gap-2">
                         <i class="fa-solid fa-users-gear"></i> Staff Portal Manager
                     </button>
                 </div>
@@ -985,7 +1107,7 @@
                 <span class="px-3 py-1 bg-amber-50 text-amber-600 rounded-full text-xs font-black tracking-widest uppercase border border-amber-100">Visual Showcase</span>
                 <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">KDT PRESTIGE AUTO GALLERY</h2>
             </div>
-            <button onclick="openGalleryGate()" class="px-4 py-2.5 bg-amber-600 hover:bg-amber-700 text-white rounded-xl font-bold text-xs shadow-lg shadow-amber-600/30 transition flex items-center gap-2 shrink-0">
+            <button data-kdt-admin onclick="openGalleryGate()" class="px-4 py-2.5 bg-amber-600 hover:bg-amber-700 text-white rounded-xl font-bold text-xs shadow-lg shadow-amber-600/30 transition flex items-center gap-2 shrink-0">
                 <i class="fa-solid fa-plus"></i> Add Gallery
             </button>
         </div>
@@ -1098,7 +1220,7 @@
 
                     <!-- Mechanic Portal Access Button -->
                     <div class="pt-3 border-t border-slate-200">
-                        <button onclick="openMechanicGate()" class="w-full py-2.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-bold text-xs shadow transition flex items-center justify-center gap-2">
+                        <button data-kdt-admin onclick="openMechanicGate()" class="w-full py-2.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl font-bold text-xs shadow transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-screwdriver-wrench text-blue-400"></i> Mechanic Portal (Update Status)
                         </button>
                     </div>
@@ -1360,7 +1482,7 @@
                     </div>
                 </div>
 
-                <button onclick="saveVehicleStatus()" class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-xs shadow-lg shadow-blue-600/30 transition flex items-center justify-center gap-2">
+                <button data-kdt-admin onclick="saveVehicleStatus()" class="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-xs shadow-lg shadow-blue-600/30 transition flex items-center justify-center gap-2">
                     <i class="fa-solid fa-cloud-arrow-up"></i> Save / Update Vehicle Status to Cloud
                 </button>
             </div>
@@ -1383,7 +1505,7 @@
             <!-- 1. APM (About) -->
             <button id="nav-btn-apm" onclick="switchModule('apm')" class="flex-1 py-2 px-1 rounded-2xl bg-red-600 text-white font-bold flex flex-col items-center justify-center gap-1 shadow-md shadow-red-600/30 transition-all">
                 <i class="fa-solid fa-house-chimney text-base"></i>
-                <span class="text-[9px] tracking-wide uppercase">APM</span>
+                <span class="text-[9px] tracking-wide uppercase">Home</span>
             </button>
             <!-- 2. GALLERY -->
             <button id="nav-btn-gallery" onclick="switchModule('gallery')" class="flex-1 py-2 px-1 rounded-2xl bg-slate-100 text-slate-600 hover:text-slate-900 border border-slate-200 font-bold flex flex-col items-center justify-center gap-1 transition-all">
@@ -1396,7 +1518,7 @@
                 <span class="text-[9px] tracking-wide uppercase">Contact</span>
             </button>
             <!-- 4. E-DOCUMENTS (Gated Modal) -->
-            <button id="nav-btn-edoc" onclick="openEDocGate()" class="flex-1 py-2 px-1 rounded-2xl bg-slate-100 text-slate-600 hover:text-slate-900 border border-slate-200 font-bold flex flex-col items-center justify-center gap-1 transition-all">
+            <button data-kdt-admin id="nav-btn-edoc" onclick="openEDocGate()" class="flex-1 py-2 px-1 rounded-2xl bg-slate-100 text-slate-600 hover:text-slate-900 border border-slate-200 font-bold flex flex-col items-center justify-center gap-1 transition-all">
                 <i class="fa-solid fa-folder-open text-base"></i>
                 <span class="text-[9px] tracking-wide uppercase">E-Docs</span>
             </button>
@@ -1409,6 +1531,27 @@
     </nav>
 
 
+
+<!-- MANAGEMENT: SOCIAL MEDIA LINK MANAGER -->
+<div id="kdt-social-modal" role="dialog" aria-modal="true" aria-label="Manage social media links">
+ <div class="social-dialog">
+   <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px"><div><div class="kdt-overline" style="color:#b91c1c">KDT MANAGEMENT</div><h3 style="font-size:21px;font-weight:950">Official Social Links</h3><p style="font-size:11px;color:#64748b">Upload an image or paste an image URL. Saved links appear on Home.</p></div><button type="button" onclick="kdtCloseSocialManager()" style="font-size:26px;padding:4px 9px" aria-label="Close social link manager">×</button></div>
+   <form id="kdt-social-form" onsubmit="kdtSaveSocialLink(event)" style="display:grid;gap:11px">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+      <label><span class="kdt-form-label">Platform</span><select id="kdt-social-platform" class="kdt-form-input"><option value="instagram">Instagram</option><option value="facebook">Facebook</option><option value="tiktok">TikTok</option><option value="youtube">YouTube</option><option value="whatsapp">WhatsApp</option><option value="website">Website</option><option value="other">Other</option></select></label>
+      <label><span class="kdt-form-label">Display name</span><input id="kdt-social-name" class="kdt-form-input" placeholder="e.g. KDT Official" maxlength="55" required></label>
+    </div>
+    <label><span class="kdt-form-label">Official page URL</span><input id="kdt-social-url" type="url" class="kdt-form-input" placeholder="https://www.instagram.com/..." required></label>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+      <label><span class="kdt-form-label">Upload icon / image (optional)</span><input id="kdt-social-file" type="file" accept="image/png,image/jpeg,image/webp,image/gif" class="kdt-form-input" style="font-size:11px"></label>
+      <label><span class="kdt-form-label">OR image URL (optional)</span><input id="kdt-social-image-url" type="url" class="kdt-form-input" placeholder="https://.../icon.png"></label>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px"><img id="kdt-social-preview" src="logo_kdt.jpg" alt="Selected social logo preview"><small style="color:#64748b;line-height:1.5">Uploaded images are compressed before saving. Leave both image fields blank to use the platform icon.</small></div>
+    <div style="display:flex;gap:10px"><button id="kdt-social-submit" type="submit" class="kdt-entry-action" style="margin-top:0;flex:1">Add Social Link</button><button type="button" onclick="kdtResetSocialForm()" style="border-radius:12px;padding:0 14px;background:#e2e8f0;font-size:12px;font-weight:900">Clear</button></div>
+   </form>
+   <div style="margin-top:22px"><h4 style="font-size:13px;font-weight:900;border-bottom:1px solid #e2e8f0;padding-bottom:9px">Saved Social Links</h4><div id="kdt-social-admin-list" style="max-height:220px;overflow:auto"><p style="font-size:12px;padding:12px;color:#64748b">Loading...</p></div></div>
+ </div>
+</div>
 
     <!-- TOAST NOTIFICATION -->
     <div id="sync-toast" class="fixed top-20 right-4 z-50 bg-emerald-600 text-white px-4 py-2.5 rounded-xl shadow-xl font-bold text-xs flex items-center gap-2 transform translate-x-96 transition-transform duration-300">
@@ -1426,6 +1569,178 @@
 
 
 
+
+
+// ===== KDT PREMIUM ROLE FLOW AND SOCIAL CHANNEL DIRECTORY =====
+// NOTE: This role gate is UI control; configure Firebase Authentication and Firestore Security Rules for real data protection.
+let kdtCurrentRole = null;
+let kdtSocialLinks = [];
+let kdtSocialEditingId = null;
+const KDT_MANAGEMENT_PASSWORD = 'KDT2026'; // UI password only, not a secure secret in public HTML.
+const KDT_PUBLIC_SECTIONS = new Set(['apm','gallery','contact','staffs']);
+const kdtSocialIcons = {instagram:'fa-brands fa-instagram',facebook:'fa-brands fa-facebook-f',tiktok:'fa-brands fa-tiktok',youtube:'fa-brands fa-youtube',whatsapp:'fa-brands fa-whatsapp',website:'fa-solid fa-globe',other:'fa-solid fa-link'};
+function kdtRequireManagement() {
+    if (kdtCurrentRole === 'management') return true;
+    if (kdtCurrentRole === 'user') alert('This tool is reserved for workshop management. Switch to Management mode first.');
+    return false;
+}
+function kdtShowManagementLogin(){
+    document.getElementById('kdt-entry-options').style.display='none';
+    document.getElementById('kdt-mgmt-panel').hidden=false;
+    document.getElementById('kdt-mgmt-error').style.display='none';
+    document.getElementById('kdt-mgmt-password').focus();
+}
+function kdtBackToChoices(){
+    document.getElementById('kdt-entry-options').style.display='grid';
+    document.getElementById('kdt-mgmt-panel').hidden=true;
+    document.getElementById('kdt-mgmt-password').value='';
+}
+function kdtManagementSignIn(event){
+    event.preventDefault();
+    const password=document.getElementById('kdt-mgmt-password').value;
+    if(password !== KDT_MANAGEMENT_PASSWORD){document.getElementById('kdt-mgmt-error').style.display='block';return;}
+    document.getElementById('kdt-mgmt-password').value='';
+    kdtEnterRole('management');
+}
+function kdtChooseUser(){kdtEnterRole('user');}
+function kdtChangeRole(){
+    kdtCurrentRole=null;
+    document.body.classList.remove('kdt-public','kdt-management');
+    document.body.classList.add('kdt-role-unset');
+    ['stock-item-modal','gallery-modal','staff-modal','apm-banner-modal','mechanic-modal','edoc-modal','login-modal'].forEach(id=>document.getElementById(id)?.classList.add('hidden'));
+    document.getElementById('kdt-social-modal').classList.remove('kdt-open');
+    kdtBackToChoices();
+    document.getElementById('kdt-entry').hidden=false;
+    document.getElementById('kdt-mode-button').style.display='none';
+}
+function kdtEnterRole(role){
+    if(!['management','user'].includes(role))return;
+    kdtCurrentRole=role;
+    const soundEnabled=document.getElementById('kdt-intro-sound').checked;
+    document.getElementById('kdt-entry').hidden=true;
+    const boot=document.getElementById('kdt-boot');boot.hidden=false;
+    // Sound starts synchronously inside a user click or form submit (required by modern autoplay rules).
+    if(soundEnabled)kdtPlayIntroAudio();
+    setTimeout(()=>{
+        boot.hidden=true;
+        document.body.classList.remove('kdt-role-unset','kdt-public','kdt-management');
+        document.body.classList.add(role==='management'?'kdt-management':'kdt-public');
+        const mode=document.getElementById('kdt-mode-button');
+        mode.style.display='inline-block';
+        document.getElementById('kdt-mode-label').textContent=role==='management'?'MANAGEMENT':'VISITOR';
+        switchModule('apm');
+        loadKdtSocialLinks();
+    },2000);
+}
+function kdtPlayIntroAudio(){
+    try {
+        const Ctx=window.AudioContext || window.webkitAudioContext;
+        if(!Ctx)return;
+        const ctx=new Ctx();
+        if(ctx.state==='suspended')ctx.resume().catch(()=>{});
+        const now=ctx.currentTime;
+        // Original short 'ignition' melody generated locally, no external audio or copyrighted track.
+        const notes=[{f:196,t:0,d:.28},{f:261.63,t:.22,d:.28},{f:329.63,t:.45,d:.32},{f:392,t:.72,d:.38},{f:523.25,t:1.03,d:.72}];
+        notes.forEach(n=>{const osc=ctx.createOscillator(),gain=ctx.createGain(),filter=ctx.createBiquadFilter();osc.type='triangle';osc.frequency.setValueAtTime(n.f,now+n.t);filter.type='lowpass';filter.frequency.value=1400;gain.gain.setValueAtTime(.0001,now+n.t);gain.gain.exponentialRampToValueAtTime(.055,now+n.t+.035);gain.gain.exponentialRampToValueAtTime(.0001,now+n.t+n.d);osc.connect(filter);filter.connect(gain);gain.connect(ctx.destination);osc.start(now+n.t);osc.stop(now+n.t+n.d+.015)});
+        setTimeout(()=>ctx.close().catch(()=>{}),2200);
+    }catch(err){console.info('Welcome sound not available on this device.');}
+}
+function kdtValidateSocialUrl(url){
+   try {const u=new URL(url);return u.protocol==='https:'&&!!u.hostname;} catch{return false;}
+}
+function kdtSocialCollection(){return db.collection('kdt_records');}
+async function loadKdtSocialLinks(){
+    const grid=document.getElementById('kdt-social-grid');if(!grid)return;
+    try{
+        const snap=await kdtSocialCollection().where('type','==','social_link').get();
+        kdtSocialLinks=snap.docs.map(doc=>({id:doc.id,...doc.data()})).filter(x=>kdtValidateSocialUrl(x.url));
+        kdtSocialLinks.sort((a,b)=>(a.name||'').localeCompare(b.name||''));
+        kdtRenderSocialLinks();
+        if(document.getElementById('kdt-social-modal').classList.contains('kdt-open'))kdtRenderSocialAdmin();
+    }catch(err){console.warn('Social links could not be loaded:',err);grid.textContent='Social links are temporarily unavailable.';}
+}
+function kdtRenderSocialLinks(){
+    const grid=document.getElementById('kdt-social-grid');grid.replaceChildren();
+    if(!kdtSocialLinks.length){const txt=document.createElement('p');txt.style.cssText='grid-column:1/-1;font-size:12px;color:#b8c7db;padding:12px 0';txt.textContent=kdtCurrentRole==='management'?'No social channels saved yet. Use Manage Social Links to add your first one.':'Official social channels are coming soon.';grid.append(txt);return;}
+    for(const item of kdtSocialLinks){
+        const link=document.createElement('a');link.className='kdt-social-tile';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label',`Visit ${item.name} on ${item.platform||'social media'}`);
+        if(item.image&&(kdtValidateSocialUrl(item.image)||/^data:image\/(?:png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(item.image))){const img=document.createElement('img');img.src=item.image;img.alt=item.name+' icon';img.loading='lazy';img.onerror=()=>{img.remove();const i=document.createElement('i');i.className=kdtSocialIcons[item.platform]||kdtSocialIcons.other;link.prepend(i);};link.append(img);}
+        else{const i=document.createElement('i');i.className=kdtSocialIcons[item.platform]||kdtSocialIcons.other;link.append(i);}
+        const info=document.createElement('span'),title=document.createElement('b'),small=document.createElement('small');title.textContent=item.name||'Official Channel';small.textContent=(item.platform||'Official').toUpperCase()+' · Visit page';info.append(title,small);link.append(info);grid.append(link);
+    }
+}
+function kdtOpenSocialManager(){
+    if(!kdtRequireManagement())return;
+    document.getElementById('kdt-social-modal').classList.add('kdt-open');
+    kdtResetSocialForm();loadKdtSocialLinks();
+}
+function kdtCloseSocialManager(){document.getElementById('kdt-social-modal').classList.remove('kdt-open');}
+function kdtResetSocialForm(){
+    kdtSocialEditingId=null;document.getElementById('kdt-social-form').reset();
+    document.getElementById('kdt-social-preview').src='logo_kdt.jpg';
+    document.getElementById('kdt-social-submit').textContent='Add Social Link';
+}
+function kdtSocialPreview(){
+    const file=document.getElementById('kdt-social-file').files[0],url=document.getElementById('kdt-social-image-url').value.trim(),preview=document.getElementById('kdt-social-preview');
+    if(file){const reader=new FileReader();reader.onload=()=>preview.src=reader.result;reader.readAsDataURL(file);}
+    else if(kdtValidateSocialUrl(url))preview.src=url;
+    else if(kdtSocialEditingId){preview.src=kdtSocialLinks.find(x=>x.id===kdtSocialEditingId)?.image||'logo_kdt.jpg';}
+    else preview.src='logo_kdt.jpg';
+}
+function kdtCompressSocialImage(file){
+    return new Promise((resolve,reject)=>{
+        if(!file.type.startsWith('image/'))return reject(Error('Please choose an image.'));
+        if(file.size>5*1024*1024)return reject(Error('Please choose an image smaller than 5 MB.'));
+        const reader=new FileReader();reader.onerror=()=>reject(Error('Could not read image.'));
+        reader.onload=()=>{const img=new Image();img.onerror=()=>reject(Error('Invalid image file.'));img.onload=()=>{try{const maxDim=440,scale=Math.min(1,maxDim/Math.max(img.width,img.height));const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(img.width*scale));canvas.height=Math.max(1,Math.round(img.height*scale));const c=canvas.getContext('2d');c.fillStyle='#ffffff';c.fillRect(0,0,canvas.width,canvas.height);c.drawImage(img,0,0,canvas.width,canvas.height);const data=canvas.toDataURL('image/jpeg',.75);if(data.length>450000)throw Error('Image is too large after compression.');resolve(data);}catch(e){reject(e);}};img.src=reader.result;};reader.readAsDataURL(file);
+    });
+}
+async function kdtSaveSocialLink(event){
+    event.preventDefault();if(!kdtRequireManagement())return;
+    const platform=document.getElementById('kdt-social-platform').value;
+    const name=document.getElementById('kdt-social-name').value.trim();
+    const url=document.getElementById('kdt-social-url').value.trim();
+    const imageUrl=document.getElementById('kdt-social-image-url').value.trim();
+    const file=document.getElementById('kdt-social-file').files[0];
+    if(!name||name.length>55||!kdtValidateSocialUrl(url))return alert('Enter a name and a full HTTPS social media link.');
+    if(imageUrl&&!kdtValidateSocialUrl(imageUrl))return alert('Image URL must begin with https://');
+    const btn=document.getElementById('kdt-social-submit');btn.disabled=true;btn.textContent='Saving...';
+    try{
+        const previous=kdtSocialEditingId?kdtSocialLinks.find(x=>x.id===kdtSocialEditingId):null;
+        let image=previous?.image||'';
+        if(imageUrl)image=imageUrl;
+        if(file)image=await kdtCompressSocialImage(file);
+        const data={type:'social_link',platform,name,url,image,updatedAt:firebase.firestore.FieldValue.serverTimestamp()};
+        if(kdtSocialEditingId)await kdtSocialCollection().doc(kdtSocialEditingId).update(data);
+        else await kdtSocialCollection().add({...data,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+        showToast('Social link saved to Firebase.');kdtResetSocialForm();await loadKdtSocialLinks();
+    }catch(err){console.error('Social link save failed:',err);alert('Could not save social link. Check Firebase permissions and image size.');}
+    finally{btn.disabled=false;btn.textContent=kdtSocialEditingId?'Save Changes':'Add Social Link';}
+}
+function kdtEditSocialLink(id){
+    if(!kdtRequireManagement())return;
+    const item=kdtSocialLinks.find(x=>x.id===id);if(!item)return;
+    kdtSocialEditingId=id;
+    document.getElementById('kdt-social-platform').value=item.platform||'other';
+    document.getElementById('kdt-social-name').value=item.name||'';
+    document.getElementById('kdt-social-url').value=item.url||'';
+    document.getElementById('kdt-social-image-url').value=kdtValidateSocialUrl(item.image||'')?item.image:'';
+    document.getElementById('kdt-social-file').value='';
+    document.getElementById('kdt-social-preview').src=item.image||'logo_kdt.jpg';
+    document.getElementById('kdt-social-submit').textContent='Save Changes';
+    document.getElementById('kdt-social-form').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+async function kdtDeleteSocialLink(id){
+    if(!kdtRequireManagement())return;
+    const item=kdtSocialLinks.find(x=>x.id===id);if(!item||!confirm(`Permanently remove ${item.name} from the website?`))return;
+    try{await kdtSocialCollection().doc(id).delete();if(kdtSocialEditingId===id)kdtResetSocialForm();showToast('Social link removed.');await loadKdtSocialLinks();}
+    catch(err){console.error(err);alert('Could not delete social link. Check Firebase permissions.');}
+}
+function kdtRenderSocialAdmin(){
+    const container=document.getElementById('kdt-social-admin-list');container.replaceChildren();
+    if(!kdtSocialLinks.length){const p=document.createElement('p');p.style.cssText='font-size:12px;padding:12px;color:#64748b';p.textContent='No social links saved.';container.append(p);return;}
+    for(const item of kdtSocialLinks){const row=document.createElement('div');row.className='kdt-social-listrow';const name=document.createElement('b');name.textContent=item.name+' · '+item.platform;const acts=document.createElement('div');acts.style.cssText='display:flex;gap:8px';const edit=document.createElement('button');edit.type='button';edit.style.cssText='background:#dbeafe;color:#1d4ed8';edit.textContent='Edit';edit.onclick=()=>kdtEditSocialLink(item.id);const del=document.createElement('button');del.type='button';del.style.cssText='background:#fee2e2;color:#b91c1c';del.textContent='Delete';del.onclick=()=>kdtDeleteSocialLink(item.id);acts.append(edit,del);row.append(name,acts);container.append(row);}
+}
 
         // --- SERVICE WORKER REGISTRATION FOR PWA INSTALLATION ---
         if ('serviceWorker' in navigator) {
@@ -1495,7 +1810,9 @@
 
 // --- MECHANIC PORTAL GATE & MANAGER ---
         function openMechanicGate() {
-            const pass = prompt("Enter Mechanic / Portal Password:");
+            if(!kdtRequireManagement())return;
+            const pass = 'KDT2026'; // Manager authenticated at entrance.
+
             if (pass === 'KDT2026') {
                 document.getElementById('mechanic-modal').classList.remove('hidden');
                 loadMechanicVehiclesList();
@@ -1511,6 +1828,7 @@
         
 
 async function saveVehicleStatus() {
+            if(!kdtRequireManagement())return;
             const plate = document.getElementById('mech-plate').value.trim().toUpperCase();
             const customer = document.getElementById('mech-customer').value.trim().toUpperCase();
             const model = document.getElementById('mech-model').value.trim().toUpperCase();
@@ -1786,6 +2104,7 @@ Please let me know the next steps or when I can come over for an interview. Than
 
 
 function verifyPassword() {
+    if(!kdtRequireManagement())return;
     const pass = document.getElementById('login-password-input').value;
     if (pass === 'KDT2026') {
         document.getElementById('login-modal').classList.add('hidden');
@@ -1798,12 +2117,14 @@ function verifyPassword() {
 
 
 function openEDocGate() {
-    document.getElementById('login-modal').classList.remove('hidden');
-    document.getElementById('login-password-input').value = '';
-    document.getElementById('login-error').classList.add('hidden');
+    if(!kdtRequireManagement())return;
+    // Manager has already entered the portal password; no second login required.
+    document.getElementById('login-modal').classList.add('hidden');
+    document.getElementById('edoc-modal').classList.remove('hidden');
 }
 
 function selectEDocTab(tabName) {
+    if(!kdtRequireManagement())return;
     document.getElementById('edoc-modal').classList.add('hidden');
     switchModule(tabName);
 }
@@ -1815,6 +2136,10 @@ function closeEDocModal() {
 
 
 function switchModule(tabName) {
+            if (kdtCurrentRole !== 'management' && !KDT_PUBLIC_SECTIONS.has(tabName)) {
+                if (kdtCurrentRole === 'user') alert('Management access required for that section.');
+                return;
+            }
             currentTab = tabName;
             
             // Close login modal if user switches to any tab
@@ -1921,6 +2246,7 @@ function switchModule(tabName) {
         }
 
         function syncAllModules(sourceTab) {
+            if(!kdtRequireManagement())return;
             let customer = '', vehicle = '', plate = '', mileage = '', chassis = '';
             if (sourceTab === 'jobcard') {
                 customer = document.getElementById('jc-input-customer').value;
@@ -1970,6 +2296,7 @@ function switchModule(tabName) {
 
         // --- SAVE FULL DOCUMENT DATA PERMANENTLY TO FIREBASE ---
         async function handleCloudSave() {
+            if(!kdtRequireManagement())return;
             try {
                 let recordData = { type: currentTab, timestamp: new Date().toISOString() };
                 
@@ -2028,6 +2355,7 @@ function switchModule(tabName) {
         }
 
         async function fetchDatabaseRecords() {
+            if(!kdtRequireManagement())return;
             const tbody = document.getElementById('db-records-body');
             tbody.innerHTML = `<tr><td colspan="6" class="p-6 text-center text-slate-500 font-medium">Loading records from Firebase...</td></tr>`;
             try {
@@ -2194,6 +2522,7 @@ function switchModule(tabName) {
             jcUpdatePreview(type);
         }
         function jcAddRow(type) {
+            if(!kdtRequireManagement())return;
             if (type === 'primary') jcPrimary.push({ description: '' });
             else jcSecondary.push({ description: '' });
             jcRenderEditor(type);
@@ -2249,9 +2578,12 @@ function switchModule(tabName) {
                 container.appendChild(div);
             });
         }
-        function qAddItem() { qItems.push({ desc: 'New Item', sub: '', qty: 1, price: 0.00 }); qRenderItems(); qUpdatePreview(); }
-        function qRemoveItem(i) { if (qItems.length > 1) { qItems.splice(i, 1); qRenderItems(); qUpdatePreview(); } }
-        function qUpdateItem(i, k, v) { qItems[i][k] = (k === 'qty' || k === 'price') ? parseFloat(v) || 0 : v; qUpdatePreview(); }
+        function qAddItem() {
+            if(!kdtRequireManagement())return; qItems.push({ desc: 'New Item', sub: '', qty: 1, price: 0.00 }); qRenderItems(); qUpdatePreview(); }
+        function qRemoveItem(i) {
+            if(!kdtRequireManagement())return; if (qItems.length > 1) { qItems.splice(i, 1); qRenderItems(); qUpdatePreview(); } }
+        function qUpdateItem(i, k, v) {
+            if(!kdtRequireManagement())return; qItems[i][k] = (k === 'qty' || k === 'price') ? parseFloat(v) || 0 : v; qUpdatePreview(); }
         function formatMoney(n) { return n.toLocaleString('en-MY', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
 
         function qUpdatePreview() {
@@ -2294,9 +2626,12 @@ function switchModule(tabName) {
                 container.appendChild(div);
             });
         }
-        function invAddItem() { invItems.push({ desc: 'NEW ITEM', qty: 1, price: 0 }); invRenderItems(); invUpdatePreview(); }
-        function invRemoveItem(i) { if (invItems.length > 1) { invItems.splice(i, 1); invRenderItems(); invUpdatePreview(); } }
-        function invUpdateItem(i, k, v) { invItems[i][k] = (k === 'qty' || k === 'price') ? parseFloat(v) || 0 : v; invUpdatePreview(); }
+        function invAddItem() {
+            if(!kdtRequireManagement())return; invItems.push({ desc: 'NEW ITEM', qty: 1, price: 0 }); invRenderItems(); invUpdatePreview(); }
+        function invRemoveItem(i) {
+            if(!kdtRequireManagement())return; if (invItems.length > 1) { invItems.splice(i, 1); invRenderItems(); invUpdatePreview(); } }
+        function invUpdateItem(i, k, v) {
+            if(!kdtRequireManagement())return; invItems[i][k] = (k === 'qty' || k === 'price') ? parseFloat(v) || 0 : v; invUpdatePreview(); }
         function numberToWords(amount) {
             if (amount === 0) return "Zero";
             const ones = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen"];
@@ -2457,6 +2792,9 @@ function switchModule(tabName) {
             invUpdatePreview();
             loadPublicGallery();
             loadApBanner();
+            document.getElementById('kdt-social-file').addEventListener('change',kdtSocialPreview);
+            document.getElementById('kdt-social-image-url').addEventListener('input',kdtSocialPreview);
+            // Entry overlay stays on top until a visitor or manager is chosen.
         });
 
 
@@ -2466,7 +2804,9 @@ function switchModule(tabName) {
         let editingStaffId = null;
 
         function openStaffGate() {
-            const pass = prompt("Enter Staff Portal Password:");
+            if(!kdtRequireManagement())return;
+            const pass = 'KDTSTAFF2026'; // Management role was already unlocked at entry.
+
             if (pass === 'KDTSTAFF2026') {
                 document.getElementById('staff-modal').classList.remove('hidden');
                 loadStaffAdminList();
@@ -2487,6 +2827,7 @@ function switchModule(tabName) {
         }
 
        function editStaffMember(id, name, role, qual, phone, rank, image) {
+            if(!kdtRequireManagement())return;
     editingStaffId = id;
     document.getElementById('staff-name').value = name;
     document.getElementById('staff-role').value = role;
@@ -2500,6 +2841,7 @@ function switchModule(tabName) {
 
 
 async function saveStaffMember() {
+            if(!kdtRequireManagement())return;
     const name = document.getElementById('staff-name').value.trim().toUpperCase();
     const role = document.getElementById('staff-role').value.trim().toUpperCase();
     const qual = document.getElementById('staff-qual').value.trim().toUpperCase();
@@ -2530,6 +2872,7 @@ async function saveStaffMember() {
 }
 
 async function executeStaffSave(name, role, qual, phone, rank, image) {
+            if(!kdtRequireManagement())return;
     try {
         if (editingStaffId) {
             await db.collection("kdt_records").doc(editingStaffId).update({
@@ -2652,6 +2995,7 @@ async function executeStaffSave(name, role, qual, phone, rank, image) {
         }
 
         async function deleteStaffMember(docId) {
+            if(!kdtRequireManagement())return;
             if (confirm("Are you sure you want to remove this crew member?")) {
                 try {
                     await db.collection("kdt_records").doc(docId).delete();
@@ -2753,6 +3097,7 @@ async function executeStaffSave(name, role, qual, phone, rank, image) {
         }
 
         async function deleteStaffMember(docId) {
+            if(!kdtRequireManagement())return;
             if (confirm("Are you sure you want to remove this crew member?")) {
                 try {
                     await db.collection("kdt_records").doc(docId).delete();
@@ -2857,6 +3202,7 @@ async function executeStaffSave(name, role, qual, phone, rank, image) {
 
        
         async function deleteStaffMember(docId) {
+            if(!kdtRequireManagement())return;
             if (confirm("Are you sure you want to remove this crew member?")) {
                 try {
                     await db.collection("kdt_records").doc(docId).delete();
@@ -2874,7 +3220,8 @@ async function executeStaffSave(name, role, qual, phone, rank, image) {
 
 // --- APM HOMEPAGE BANNER MANAGER ---
 function openApBannerGate() {
-    const pass = prompt("Enter Portal Password:");
+    if(!kdtRequireManagement())return;
+    const pass = 'KDT2026';
     if (pass === 'KDT2026') {
         document.getElementById('apm-banner-modal').classList.remove('hidden');
     } else if (pass !== null) {
@@ -2888,6 +3235,7 @@ function closeApBannerModal() {
 }
 
 async function saveApBannerPhoto() {
+            if(!kdtRequireManagement())return;
     const fileInput = document.getElementById('apm-banner-file');
     if (!fileInput.files || !fileInput.files[0]) {
         alert("Please select an image file first.");
@@ -2945,7 +3293,8 @@ async function loadApBanner() {
 
 // --- GALLERY MANAGER FUNCTIONS ---
         function openGalleryGate() {
-            const pass = prompt("Enter Gallery Portal Password:");
+            if(!kdtRequireManagement())return;
+            const pass = 'KDT2026';
             if (pass === 'KDT2026') {
                 document.getElementById('gallery-modal').classList.remove('hidden');
                 loadGalleryAdminList();
@@ -2960,6 +3309,7 @@ async function loadApBanner() {
         }
 
         async function saveGalleryPhoto() {
+            if(!kdtRequireManagement())return;
             const fileInput = document.getElementById('gallery-file-input');
             if (!fileInput.files || !fileInput.files[0]) {
                 alert("Please select an image file first.");
@@ -3057,6 +3407,7 @@ async function loadApBanner() {
         }
 
         async function deleteGalleryPhoto(docId) {
+            if(!kdtRequireManagement())return;
             if (confirm("Are you sure you want to delete this photo from the gallery?")) {
                 try {
                     await db.collection("kdt_records").doc(docId).delete();
@@ -3170,7 +3521,7 @@ async function loadApBanner() {
         function inventoryActionButtons(item, label) {
             if (!item) return '';
             const safeId=inventoryEscape(item.id);
-            return `<span class="inline-flex flex-wrap gap-1 items-center whitespace-nowrap"><span class="text-[10px] font-bold text-slate-500 mr-1">${inventoryEscape(label)}</span><button type="button" onclick="openInventoryForm('${safeId}')" class="px-2 py-1.5 bg-blue-50 hover:bg-blue-100 text-blue-800 rounded-lg font-bold">Edit</button><button type="button" onclick="deleteInventoryItem('${safeId}')" class="px-2 py-1.5 bg-red-50 hover:bg-red-100 text-red-700 rounded-lg font-bold">Delete</button></span>`;
+            return `<span class="inline-flex flex-wrap gap-1 items-center whitespace-nowrap"><span class="text-[10px] font-bold text-slate-500 mr-1">${inventoryEscape(label)}</span><button data-kdt-admin type="button" onclick="openInventoryForm('${safeId}')" class="px-2 py-1.5 bg-blue-50 hover:bg-blue-100 text-blue-800 rounded-lg font-bold">Edit</button><button type="button" onclick="deleteInventoryItem('${safeId}')" class="px-2 py-1.5 bg-red-50 hover:bg-red-100 text-red-700 rounded-lg font-bold">Delete</button></span>`;
         }
         function renderInventory() {
             const body=document.getElementById('stock-table-body');if(!body)return;
@@ -3228,6 +3579,7 @@ async function loadApBanner() {
             inventoryUpdateBottlePreview();
         }
         function openInventoryForm(id=null) {
+            if(!kdtRequireManagement())return;
             inventoryInitPeriodSelectors();inventoryUpdateCategoryOptions();
             inventoryEditingId=id;
             const item=id?inventoryItems.find(x=>x.id===id):null;
@@ -3250,6 +3602,7 @@ async function loadApBanner() {
         }
         function closeInventoryForm() {const modal=document.getElementById('stock-item-modal');modal.classList.add('hidden');modal.classList.remove('flex');inventoryEditingId=null;}
         async function addInventoryCategory() {
+            if(!kdtRequireManagement())return;
             const raw=prompt('Enter the new stock category name (e.g. Brake Fluid):');if(raw===null)return;
             const name=raw.trim();if(!name||name.length>60)return alert('Please enter a category name of 1–60 characters.');
             const existing=inventoryAllCategories.find(c=>c.toLowerCase()===name.toLowerCase());
@@ -3267,6 +3620,7 @@ async function loadApBanner() {
             catch(err){console.warn('Stock saved, but audit record could not be written:',err);}
         }
         async function saveInventoryForm(event) {
+            if(!kdtRequireManagement())return;
             event.preventDefault();if(inventoryBusy)return;
             const category=document.getElementById('stock-form-category').value;
             const name=document.getElementById('stock-form-name').value.trim();
@@ -3301,6 +3655,7 @@ async function loadApBanner() {
             finally{inventoryBusy=false;submit.disabled=false;submit.textContent=old?'Save Changes':'Add Item';}
         }
         async function deleteInventoryItem(id) {
+            if(!kdtRequireManagement())return;
             const item=inventoryItems.find(x=>x.id===id);if(!item)return;
             const period=inventoryPeriodKey(),label=`${inventoryCategory(item)} / ${inventoryItemName(item)} (${inventoryKind(item)==='box'?'Box':inventoryKind(item)==='loose'?'Loose bottles':'Quantity'})`;
             if(!confirm(`Permanently delete “${label}” from ${inventoryPeriodLabel()}?\n\nThis item will be removed from Firebase and cannot be restored.`))return;
