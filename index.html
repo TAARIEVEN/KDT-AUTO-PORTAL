@@ -273,28 +273,271 @@ body.kdt-public #kdt-public-hero{display:block!important}
 @media(max-width:430px){.kdt-cinematic-footer{width:78vw;bottom:calc(max(30px,5.5vh) + env(safe-area-inset-bottom,0px))}.kdt-cinematic-status{font-size:10px;letter-spacing:1.1px}}
 @media(prefers-reduced-motion:reduce){.kdt-cinematic-image,.kdt-cinematic-light,.kdt-cinematic-fill,#kdt-entry.kdt-entry-in .entry-wrap{animation:none!important}.kdt-cinematic-fill{transform:scaleX(1)}}
 
+
+/* ===== KDT RACING-STYLE LOGIN + GUEST DRIFT: 2026-11-29 ===== */
+#kdt-entry,#kdt-drift{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif}
+#kdt-entry{padding:clamp(12px,2.5vw,28px);background:radial-gradient(circle at 12% 100%,rgba(215,34,47,.23),transparent 42%),radial-gradient(circle at 95% 5%,rgba(246,176,52,.12),transparent 37%),#060d1d;overscroll-behavior:contain}
+#kdt-entry::before{opacity:.16;mask-image:linear-gradient(145deg,#000,transparent 68%);background:repeating-conic-gradient(#f6f7fa 0 25%,transparent 0 50%) 0 0 / 48px 48px}
+#kdt-entry .entry-wrap{width:min(calc(100vw - 28px),1050px);max-width:1050px;min-height:min(635px,calc(100dvh - 50px));display:grid;grid-template-columns:47% 53%;padding:0;overflow:hidden;border-radius:29px;box-shadow:0 30px 110px #000c,0 0 0 1px #fff2;background:#fff;border:1px solid #fff3;text-align:left;color:#0c1830}
+.kdt-login-main{padding:clamp(25px,4.3vw,55px);display:flex;flex-direction:column;justify-content:center;min-width:0;position:relative;background:linear-gradient(155deg,#fff 12%,#fffdf8 70%,#fbf2ed 100%)}
+.kdt-login-brand{display:flex;align-items:center;gap:12px;min-width:0}
+.kdt-login-logo{width:60px;height:60px;display:grid;place-items:center;flex-shrink:0;background:#fff;border:1px solid #e2e7f0;border-radius:17px;box-shadow:0 4px 16px #07234c1c;padding:5px}
+.kdt-login-logo img{width:100%;height:100%;object-fit:contain;border-radius:13px}
+.kdt-login-brand>div:last-child{min-width:0;display:grid;gap:4px}
+.kdt-login-mini{font-size:9px;letter-spacing:1.6px;font-weight:900;color:#d02236}
+.kdt-login-brand strong{font-size:clamp(13px,1.65vw,18px);font-weight:950;letter-spacing:.35px;line-height:1.2}
+.kdt-login-copy{margin-top:clamp(25px,5vh,47px)}
+.kdt-login-eyebrow{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:1.2px;font-weight:900;color:#bd2632}
+.kdt-login-dot,.kdt-led{width:8px;height:8px;flex-shrink:0;border-radius:100%;background:#eb2637;box-shadow:0 0 0 5px #e9273820}
+#kdt-entry .kdt-login-copy h2{font-size:clamp(35px,4.2vw,56px);line-height:1.04;letter-spacing:-1.8px;font-weight:950;color:#07152b;margin:12px 0 13px}
+#kdt-entry .kdt-login-copy h2 em{font-style:normal;color:#df2037}
+#kdt-entry .kdt-login-copy p{max-width:370px;color:#4e5e72;font-size:13px;line-height:1.65;margin:0}
+#kdt-entry #kdt-entry-options{display:grid;grid-template-columns:1fr;gap:11px;margin-top:27px}
+#kdt-entry #kdt-entry-options[style*="none"]{display:none!important}
+#kdt-entry .kdt-role-btn{position:relative;display:flex!important;align-items:center;gap:13px;min-width:0;padding:17px 15px;text-align:left;border-radius:16px;background:#fff;border:1px solid #e1e5eb;box-shadow:0 5px 16px #0c21400a;color:#142339;transition:transform .22s,border-color .22s,box-shadow .22s;cursor:pointer}
+#kdt-entry .kdt-role-btn:hover,#kdt-entry .kdt-role-btn:focus-visible{transform:translateY(-2px);border-color:#c42a3d;box-shadow:0 12px 24px #1123401f;outline:2px solid transparent}
+#kdt-entry .kdt-role-btn:focus-visible{outline:3px solid #f29b30;outline-offset:2px}
+#kdt-entry .kdt-manage-choice{background:linear-gradient(115deg,#0d1c35,#162a48);border-color:#243957;color:#fff}
+#kdt-entry .kdt-guest-choice{background:linear-gradient(118deg,#fff5db,#fffcf6);border-color:#edd2a0}
+#kdt-entry .kdt-choice-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex-shrink:0;background:#e62a3d;color:white}
+#kdt-entry .kdt-guest-choice .kdt-choice-icon{background:#f2b432;color:#132138}
+#kdt-entry .kdt-choice-icon i{font-size:20px;margin:0;display:inline;color:inherit}
+#kdt-entry .kdt-choice-copy{flex:1;min-width:0;display:grid;gap:3px}
+#kdt-entry .kdt-choice-tag{font-weight:850;font-size:8px;letter-spacing:1.3px;color:#f3b1b8}
+#kdt-entry .kdt-guest-choice .kdt-choice-tag{color:#9b5510}
+#kdt-entry .kdt-choice-copy b{font-size:18px;font-weight:950;letter-spacing:.5px}
+#kdt-entry .kdt-choice-copy small{font-size:11px;color:#d4dce9;margin:0;line-height:1.4}
+#kdt-entry .kdt-guest-choice .kdt-choice-copy small{color:#586478}
+#kdt-entry .kdt-choice-arrow{width:31px;height:31px;display:grid;place-items:center;background:#ffffff18;border-radius:50%;color:#fff;flex-shrink:0}
+#kdt-entry .kdt-guest-choice .kdt-choice-arrow{color:#16253e;background:#eece88}
+#kdt-entry .kdt-entry-foot{display:flex;justify-content:space-between;align-items:center;margin-top:27px;padding-top:14px;border-top:1px solid #e6e9f0;font-size:10px;color:#687589;gap:10px}
+#kdt-entry .kdt-entry-foot label{display:flex;align-items:center;gap:7px;cursor:pointer;color:#42516b;font-weight:700}
+#kdt-entry .kdt-entry-foot input{accent-color:#d92037}
+#kdt-entry #kdt-mgmt-panel{margin-top:28px;border:1px solid #e2e6ef;border-radius:18px;padding:19px;background:#f9fafc;box-shadow:0 9px 30px #0511220c}
+#kdt-entry #kdt-mgmt-panel[hidden]{display:none!important}
+#kdt-entry .kdt-form-heading{display:flex;gap:10px;align-items:center;margin-bottom:20px}
+#kdt-entry .kdt-form-lock{display:grid;place-items:center;color:white;background:#d91e36;border-radius:12px;width:43px;height:43px}
+#kdt-entry .kdt-form-heading>div{display:grid;gap:2px}
+#kdt-entry .kdt-form-heading strong{font-size:16px;font-weight:950}
+#kdt-entry .kdt-form-heading small{color:#77849b;font-size:11px}
+#kdt-entry .kdt-password-label{font-size:10px;letter-spacing:1px;font-weight:900;color:#42516b;display:block;margin:0 0 8px}
+#kdt-entry .kdt-login-input-wrap{position:relative}
+#kdt-entry .kdt-role-field{padding-right:50px;border:1px solid #b6c2d3;outline:0;border-radius:12px;background:#fff;color:#132038}
+#kdt-entry .kdt-role-field:focus{border-color:#d7233d;box-shadow:0 0 0 3px #dc2d3d20}
+#kdt-entry .kdt-reveal-password{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:39px;height:39px;display:grid;place-items:center;color:#66778d;border-radius:9px;cursor:pointer}
+#kdt-entry .kdt-entry-action{background:#dd2138;box-shadow:0 8px 22px #da243244;display:flex;justify-content:center;gap:10px;align-items:center;padding:14px}
+#kdt-entry .kdt-role-back{width:100%;text-align:center;color:#556479;margin-top:5px}
+#kdt-entry .kdt-login-visual{position:relative;min-width:0;min-height:560px;overflow:hidden;background:radial-gradient(circle at 62% 34%,#ffe6a0 0%,#ffc144 32%,#f29e0b 73%,#df7109 110%);isolation:isolate;color:#151c2b}
+#kdt-entry .kdt-login-visual::before{content:'';position:absolute;top:-22%;right:-23%;width:76%;height:108%;transform:rotate(26deg);background:repeating-conic-gradient(#fff 0 25%,#101e32 0 50%) 0 0/52px 52px;opacity:.09;z-index:-1}
+#kdt-entry .kdt-login-visual::after{content:'';position:absolute;left:-44%;bottom:-44%;width:130%;aspect-ratio:1;border:65px solid #f9eac640;border-radius:50%;z-index:-1}
+.kdt-visual-kicker{position:absolute;left:7%;top:7%;font-size:10px;font-weight:900;letter-spacing:1.8px;display:flex;align-items:center;gap:10px}
+.kdt-visual-track{position:absolute;right:8%;top:7%;border:1px solid #18233b8e;border-radius:999px;padding:7px 13px;font-size:9px;letter-spacing:1px;font-weight:950}
+.kdt-visual-speedlines{position:absolute;left:-10%;right:-20%;top:48%;height:140px;transform:skewY(-11deg);background:repeating-linear-gradient(180deg,transparent 0 22px,#fff6 23px 25px,transparent 26px 45px);opacity:.6}
+.kdt-login-showcar{position:absolute;width:110%;left:-5%;top:24%;transform:rotate(-4deg);filter:drop-shadow(0 27px 26px #4d210561);animation:kdt-login-car-float 4s ease-in-out infinite}
+.kdt-login-showcar svg{width:100%;height:auto;display:block}
+.kdt-login-showcar .kdt-spin-wheel{transform-origin:0 0;animation:kdt-wheel-idle 3s linear infinite}
+.kdt-visual-title{position:absolute;bottom:15%;left:9%;font-size:clamp(33px,4.4vw,62px);font-weight:950;line-height:1.02;letter-spacing:-1.7px}
+.kdt-visual-title b{color:#fdfefe;text-shadow:0 2px 2px #9e3c0a55}
+.kdt-visual-footer{position:absolute;bottom:5%;left:9%;right:8%;border-top:1px solid #562c1555;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:9px;font-weight:900;letter-spacing:1.2px}
+.kdt-flag-symbol{font-size:19px;letter-spacing:0}
+@keyframes kdt-login-car-float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-11px) rotate(-3deg)}}
+@keyframes kdt-wheel-idle{to{rotate:360deg}}
+@media(max-width:850px){#kdt-entry .entry-wrap{grid-template-columns:1fr;width:min(calc(100vw - 24px),570px);min-height:0;margin:auto}#kdt-entry .kdt-login-main{padding:clamp(21px,5vw,30px)}#kdt-entry .kdt-login-copy{margin-top:20px}#kdt-entry .kdt-login-copy h2{font-size:clamp(35px,9vw,48px)}#kdt-entry .kdt-login-visual{min-height:195px}#kdt-entry .kdt-login-showcar{width:60%;top:-22%;left:40%;transform:rotate(-5deg)}#kdt-entry .kdt-visual-title{font-size:clamp(26px,7vw,38px);bottom:19%;left:7%}#kdt-entry .kdt-visual-kicker{top:12%}#kdt-entry .kdt-visual-track{display:none}#kdt-entry .kdt-visual-footer{bottom:7%;left:7%;font-size:8px}}
+@media(max-width:420px){#kdt-entry{padding:9px 7px}#kdt-entry .entry-wrap{width:100%;border-radius:20px}#kdt-entry .kdt-login-main{padding:18px 19px 16px}#kdt-entry .kdt-login-logo{width:50px;height:50px;border-radius:14px}#kdt-entry .kdt-login-mini{font-size:8px;letter-spacing:1px}#kdt-entry .kdt-login-brand strong{font-size:13px}#kdt-entry .kdt-login-copy{margin-top:18px}#kdt-entry .kdt-login-copy h2{font-size:35px;letter-spacing:-1px;margin:8px 0}#kdt-entry .kdt-login-copy p{font-size:12px;line-height:1.5}#kdt-entry #kdt-entry-options{margin-top:19px;gap:10px}#kdt-entry .kdt-role-btn{padding:11px 12px;gap:10px}#kdt-entry .kdt-choice-icon{width:41px;height:41px}#kdt-entry .kdt-choice-copy b{font-size:16px}#kdt-entry .kdt-choice-copy small{font-size:10px}#kdt-entry .kdt-entry-foot{margin-top:17px}#kdt-entry .kdt-login-visual{min-height:165px}#kdt-entry .kdt-login-showcar{width:70%;top:-13%;left:31%}#kdt-entry .kdt-visual-title{font-size:25px;bottom:18%}}
+/* Full-screen drifting sequence: intentionally separate from native PWA splash. */
+#kdt-drift{position:fixed;inset:0;z-index:250;display:block;overflow:hidden;background:#050c19;color:#fff;isolation:isolate}
+#kdt-drift[hidden]{display:none!important}
+#kdt-drift .kdt-drift-stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(circle at 72% 51%,#3b516e 0%,#111c31 42%,#070d1b 78%)}
+#kdt-drift .kdt-drift-stage::before{content:'';position:absolute;inset:-15%;background:repeating-conic-gradient(#fff 0 25%,transparent 0 50%) 0 0 / 80px 80px;opacity:.055;mask-image:linear-gradient(135deg,#000,transparent 70%)}
+.kdt-drift-backlight{position:absolute;left:28%;bottom:16%;width:90vw;height:60vh;transform:rotate(-14deg);background:radial-gradient(ellipse,#ed29384e,transparent 65%);filter:blur(18px)}
+.kdt-drift-speed{position:absolute;inset:20% -30%;opacity:.21;background:repeating-linear-gradient(-8deg,transparent 0 24px,#fff 25px 26px,transparent 27px 68px);animation:kdt-road-zoom .5s linear infinite}
+.kdt-drift-copy{position:absolute;top:clamp(8%,11vh,16%);left:clamp(19px,7vw,100px);z-index:3;pointer-events:none}
+.kdt-drift-copy>span{font-size:clamp(10px,1.2vw,15px);font-weight:950;letter-spacing:3px;color:#ffc2c7}
+.kdt-drift-copy h2{font-size:clamp(40px,8.1vw,108px);line-height:.96;letter-spacing:-3px;margin:18px 0 13px;font-weight:950;max-width:920px;text-shadow:0 12px 28px #0009}
+.kdt-drift-copy h2 em{color:#ff3349;font-style:normal}
+.kdt-drift-copy p{font-size:clamp(13px,2vw,20px);letter-spacing:.2px;color:#d4deee;font-weight:700}
+.kdt-drift-track{position:absolute;inset:auto -12% 8% -12%;height:39%;transform:perspective(650px) rotateX(31deg) rotate(-4deg);transform-origin:center bottom;background:linear-gradient(165deg,#0c1528,#26354c 40%,#080d18);border-top:3px solid #ffe1e447;box-shadow:0 -20px 80px #c11b2c33;overflow:hidden}
+.kdt-drift-lane{position:absolute;left:-100%;right:-100%;top:60%;height:8px;background:repeating-linear-gradient(90deg,#ffffff9e 0 120px,transparent 120px 240px);animation:kdt-drift-lanes .55s linear infinite}
+.kdt-drift-skid{position:absolute;top:39%;left:24%;width:70%;height:8px;border-radius:99px;background:#02060bd6;transform:rotate(-5deg) scaleX(0);transform-origin:right;box-shadow:0 16px 0 #02060bba}
+#kdt-drift.kdt-drift-active .kdt-drift-skid{animation:kdt-skid-in 2.1s 1.1s ease-out forwards}
+.kdt-drift-car{position:absolute;z-index:5;left:50%;bottom:16%;width:min(99vw,1010px);transform:translate3d(calc(-50% - 140vw),50px,0) rotate(-16deg) scale(.75);filter:drop-shadow(0 35px 14px #0008);will-change:transform}
+.kdt-drift-car svg{width:100%;height:auto;display:block}
+.kdt-drift-car .kdt-spin-wheel{transform-origin:0 0}
+#kdt-drift.kdt-drift-active .kdt-drift-car{animation:kdt-car-drift 4s cubic-bezier(.16,.75,.26,1) both}
+#kdt-drift.kdt-drift-active .kdt-spin-wheel{animation:kdt-wheel-spin .35s linear infinite}
+.kdt-drift-smoke{position:absolute;z-index:4;bottom:18%;left:32%;width:80px;height:80px;border-radius:50%;filter:blur(18px);background:#d3dce4;opacity:0;transform:scale(.3)}
+.smoke-b{left:23%;bottom:23%;width:120px;height:95px}.smoke-c{left:15%;bottom:19%;width:180px;height:120px}
+#kdt-drift.kdt-drift-active .smoke-a{animation:kdt-smoke 2.7s .9s ease-out both}
+#kdt-drift.kdt-drift-active .smoke-b{animation:kdt-smoke 2.8s 1.18s ease-out both}
+#kdt-drift.kdt-drift-active .smoke-c{animation:kdt-smoke 2.4s 1.55s ease-out both}
+.kdt-drift-bottom{position:absolute;bottom:clamp(26px,6vh,70px);left:50%;transform:translateX(-50%);width:min(calc(100vw - 54px),470px);display:grid;gap:10px;place-items:center;z-index:8;text-shadow:0 1px 8px #000c}
+.kdt-drift-bottom>span{font-size:11px;letter-spacing:3px;font-weight:950;color:#fff}
+.kdt-drift-loading{width:100%;height:7px;background:#a5b1c142;overflow:hidden;border-radius:20px;border:1px solid #ffffff4d}
+.kdt-drift-loading>span{width:100%;height:100%;display:block;background:linear-gradient(90deg,#e22235,#ff7c37,#ffe5bd);transform-origin:left;transform:scaleX(0)}
+#kdt-drift.kdt-drift-active .kdt-drift-loading>span{animation:kdt-guest-progress 3.95s linear both}
+.kdt-drift-bottom small{font-size:10px;letter-spacing:1.8px;font-weight:800;color:#cbd6e4}
+@keyframes kdt-car-drift{0%{opacity:0;transform:translate3d(calc(-50% - 140vw),80px,0) rotate(-15deg) scale(.65)}14%{opacity:1}32%{transform:translate3d(-56%,27px,0) rotate(-10deg) scale(.98)}49%{transform:translate3d(-49%,-7px,0) rotate(9deg) scale(1.08)}66%{transform:translate3d(-51%,-18px,0) rotate(-8deg) scale(1.13)}81%{transform:translate3d(-35%,-16px,0) rotate(-4deg) scale(1.1);opacity:1}100%{transform:translate3d(calc(-50% + 142vw),-85px,0) rotate(5deg) scale(.95);opacity:0}}
+@keyframes kdt-wheel-spin{to{rotate:360deg}}
+@keyframes kdt-smoke{0%{opacity:0;transform:translate3d(0,0,0) scale(.3)}17%{opacity:.67}50%{opacity:.5}100%{opacity:0;transform:translate3d(-37vw,-15vh,0) scale(5)}}
+@keyframes kdt-skid-in{from{transform:rotate(-5deg) scaleX(0)}to{transform:rotate(-5deg) scaleX(1)}}
+@keyframes kdt-road-zoom{to{background-position:120px 0}}
+@keyframes kdt-drift-lanes{to{transform:translateX(240px)}}
+@keyframes kdt-guest-progress{to{transform:scaleX(1)}}
+@media(max-width:620px){.kdt-drift-copy{top:16%;left:22px}.kdt-drift-copy h2{font-size:clamp(39px,11vw,66px);letter-spacing:-1.7px}.kdt-drift-copy>span{letter-spacing:1.5px;font-size:10px}.kdt-drift-car{width:135vw;bottom:25%}.kdt-drift-track{height:37%;bottom:12%}.kdt-drift-smoke{bottom:31%}.kdt-drift-bottom{bottom:calc(7vh + env(safe-area-inset-bottom,0px))}}
+@media(prefers-reduced-motion:reduce){#kdt-entry .kdt-login-showcar,#kdt-entry .kdt-login-showcar .kdt-spin-wheel{animation:none!important}#kdt-drift.kdt-drift-active .kdt-drift-car{animation:kdt-car-drift 4s ease-in-out both}#kdt-drift.kdt-drift-active .kdt-drift-speed{animation:none!important}}
+/* ===== END OF LOGIN UPGRADE ===== */
+
 </style>
 </head>
 <body class="antialiased selection:bg-red-600 selection:text-white kdt-role-unset">
-<!-- KDT ROLE ENTRANCE: available on web and installed PWA -->
-<div id="kdt-entry" hidden role="dialog" aria-modal="true" aria-label="Choose your KDT Prestige Auto access mode">
+<!-- KDT ROLE ENTRANCE: new responsive management / guest login -->
+<div id="kdt-entry" hidden role="dialog" aria-modal="true" aria-label="Choose Management or Guest access">
   <div class="entry-wrap">
-    <div class="kdt-role-brand"><img src="logo_kdt.jpg" alt="KDT workshop logo" onerror="this.style.display='none'"><div style="text-align:left"><div class="kdt-overline">Official Workshop Portal</div><strong style="font-weight:950;letter-spacing:1px">KDT PRESTIGE AUTO</strong></div></div>
-    <div class="kdt-overline">Welcome to the Pit Lane</div>
-    <h2>Driven by Precision.<br><span style="color:#fa5162">Built for You.</span></h2>
-    <p>Discover premium automotive care in Johor. Choose how you'd like to enter the workshop experience.</p>
-    <div id="kdt-entry-options" class="kdt-role-options">
-      <button class="kdt-role-btn" type="button" onclick="kdtChooseUser()"><i class="fa-solid fa-car-side"></i><b>USER</b><small>Explore Home, Gallery, Contact &amp; Staffs.</small></button>
-      <button class="kdt-role-btn" type="button" onclick="kdtShowManagementLogin()"><i class="fa-solid fa-shield-halved"></i><b>MANAGEMENT</b><small>Full workshop tools, edits and stock control.</small></button>
-    </div>
-    <form id="kdt-mgmt-panel" hidden onsubmit="kdtManagementSignIn(event)">
-      <label for="kdt-mgmt-password" style="font-size:12px;font-weight:900;display:block;margin-bottom:7px">Management password</label>
-      <input id="kdt-mgmt-password" class="kdt-role-field" type="password" placeholder="Enter management password" autocomplete="off" required>
-      <p id="kdt-mgmt-error" role="alert" style="color:#fda4af;font-size:12px;display:none">Incorrect password. Please try again.</p>
-      <button class="kdt-entry-action" type="submit"><i class="fa-solid fa-lock-open"></i> Unlock Management</button>
-      <button class="kdt-role-back" type="button" onclick="kdtBackToChoices()">← Back to mode selection</button>
-    </form>
-    <div class="kdt-entry-foot"><label style="display:flex;align-items:center;gap:6px;cursor:pointer"><input id="kdt-intro-sound" type="checkbox" checked> 2-second welcome sound</label><span>Johor • Malaysia</span></div>
+    <section class="kdt-login-main">
+      <div class="kdt-login-brand">
+        <div class="kdt-login-logo"><img src="logo_kdt.jpg" alt="KDT Prestige Auto logo" onerror="this.style.display='none'"></div>
+        <div><span class="kdt-login-mini">OFFICIAL WORKSHOP PORTAL</span><strong>KDT PRESTIGE AUTO</strong></div>
+      </div>
+      <div class="kdt-login-copy">
+        <div class="kdt-login-eyebrow"><span class="kdt-login-dot"></span> WELCOME TO THE PIT LANE</div>
+        <h2>Choose your <em>lane.</em></h2>
+        <p>One workshop. Two experiences. Select how you would like to enter.</p>
+      </div>
+      <div id="kdt-entry-options" class="kdt-role-options">
+        <button class="kdt-role-btn kdt-manage-choice" type="button" onclick="kdtShowManagementLogin()">
+          <span class="kdt-choice-icon"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 21 6v6c0 6-5 9-9 10-4-1-9-4-9-10V6z"/><path d="m8 12 3 3 5-6"/></svg></span>
+          <span class="kdt-choice-copy"><span class="kdt-choice-tag">RESTRICTED ACCESS</span><b>MANAGEMENT</b><small>Workshop systems, inventory &amp; records</small></span>
+          <span class="kdt-choice-arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="kdt-role-btn kdt-guest-choice" type="button" onclick="kdtChooseUser()">
+          <span class="kdt-choice-icon"><svg viewBox="0 0 24 24" aria-hidden="true" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 14h16l-2-5H6l-2 5Z"/><path d="M3 14v3h2m14 0h2v-3"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></span>
+          <span class="kdt-choice-copy"><span class="kdt-choice-tag">EXPLORE THE WORKSHOP</span><b>GUEST</b><small>Home, Gallery, Contact &amp; Staffs</small></span>
+          <span class="kdt-choice-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+      <form id="kdt-mgmt-panel" hidden onsubmit="kdtManagementSignIn(event)">
+        <div class="kdt-form-heading"><span class="kdt-form-lock" aria-hidden="true">🔒</span><div><strong>Management Login</strong><small>Enter your workshop password</small></div></div>
+        <label for="kdt-mgmt-password" class="kdt-password-label">PASSWORD</label>
+        <div class="kdt-login-input-wrap"><input id="kdt-mgmt-password" class="kdt-role-field" type="password" placeholder="Enter management password" autocomplete="current-password" required><button type="button" class="kdt-reveal-password" onclick="kdtTogglePassword()" aria-label="Show or hide password"><i class="fa-solid fa-eye" aria-hidden="true"></i></button></div>
+        <p id="kdt-mgmt-error" role="alert" style="color:#b91c1c;font-size:12px;display:none;margin-top:8px">Incorrect password. Please try again.</p>
+        <button class="kdt-entry-action" type="submit">Enter Management <span aria-hidden="true">→</span></button>
+        <button class="kdt-role-back" type="button" onclick="kdtBackToChoices()">← Back to choices</button>
+      </form>
+      <div class="kdt-entry-foot"><label><input id="kdt-intro-sound" type="checkbox" checked> Welcome sound</label><span>◉ JOHOR, MALAYSIA</span></div>
+    </section>
+    <aside class="kdt-login-visual" aria-hidden="true">
+      <span class="kdt-visual-kicker"><span class="kdt-led"></span> KDT / PRESTIGE SERIES</span>
+      <div class="kdt-visual-track"><span>START YOUR ENGINE</span></div>
+      <div class="kdt-visual-speedlines"></div>
+      <div class="kdt-login-showcar"><svg viewBox="0 0 980 390" role="img" aria-label="Illustrated KDT racing sports car" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kdt-login-paint" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#ff6772"/><stop offset=".25" stop-color="#e82036"/><stop offset=".68" stop-color="#b20b21"/><stop offset="1" stop-color="#54091b"/>
+    </linearGradient>
+    <linearGradient id="kdt-login-window" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#d6ecff"/><stop offset=".2" stop-color="#455775"/><stop offset="1" stop-color="#071222"/>
+    </linearGradient>
+    <linearGradient id="kdt-login-stripe" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#f9fbff"/><stop offset=".5" stop-color="#e9f2ff"/><stop offset="1" stop-color="#b9c8df"/>
+    </linearGradient>
+    <filter id="kdt-login-shadow" x="-50%" y="-80%" width="200%" height="270%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <ellipse cx="493" cy="340" rx="392" ry="18" fill="#05080e" opacity=".48" filter="url(#kdt-login-shadow)"/>
+  <g class="kdt-car-carbody">
+    <path d="M99 232 Q109 213 146 204 L251 192 L344 131 Q377 105 428 102 L613 104 Q681 104 724 148 L793 209 L857 218 Q898 224 908 247 L909 284 Q866 306 810 302 L805 289 L192 289 L171 300 L94 286 Q87 272 99 232Z" fill="url(#kdt-login-paint)" stroke="#650919" stroke-width="5"/>
+    <path d="M254 192 L354 131 Q385 115 433 113 L605 114 Q670 113 705 156 L758 207Z" fill="url(#kdt-login-window)" stroke="#ff9da4" stroke-width="5"/>
+    <path d="M443 117 L429 207" fill="none" stroke="#cc132b" stroke-width="12"/>
+    <path d="M440 120 L425 203" fill="none" stroke="#fbe5ea" stroke-width="2.5"/>
+    <path d="M373 137 L306 189 L417 195 L433 121" fill="#a3c8e4" opacity=".22"/>
+    <path d="M468 121 L445 196 L719 199 L665 151 L600 120" fill="#a3c8e4" opacity=".11"/>
+    <path d="M117 235 Q270 226 426 223 Q676 216 890 241" fill="none" stroke="#ffb6bd" stroke-width="7" opacity=".75"/>
+    <path d="M124 270 L887 273 L849 294 L193 293Z" fill="#111f37"/>
+    <path d="M165 248 L641 244 L701 266 L147 266Z" fill="url(#kdt-login-stripe)"/>
+    <path d="M186 251 L651 249 L682 259 L161 260Z" fill="#0b294f"/>
+    <path d="M190 261 L678 260 L689 265 L179 268Z" fill="#fdfdfd"/>
+    <path d="M153 233 L206 230 L195 241 L124 244Z" fill="#ffe3d0"/>
+    <path d="M827 225 L888 232 L894 243 L835 238Z" fill="#f7f8ff"/>
+    <path d="M877 244 L902 251 L903 267 L869 266Z" fill="#191e28"/>
+    <path d="M858 264 L901 267 L904 278 L854 279Z" fill="#0e1826"/>
+    <path d="M158 203 L171 189 L228 186 L225 195Z" fill="#252c3a"/>
+    <path d="M380 144 L624 142" stroke="#fff" stroke-width="3" opacity=".3"/>
+    <text x="503" y="263" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="900" font-style="italic" text-anchor="middle" letter-spacing="2">KDT</text>
+    <path d="M553 237 L604 231" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M327 233 L361 233" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M724 213 L766 215 L744 225 L726 222Z" fill="#192b42" stroke="#e2e9f4" stroke-width="2"/>
+  </g>
+  <g transform="translate(256 285)"><g class="kdt-spin-wheel">
+    <circle r="68" fill="#080b12" stroke="#29303d" stroke-width="7"/><circle r="49" fill="#a8b9cb" stroke="#f5f8ff" stroke-width="5"/>
+    <circle r="39" fill="#192b44"/><path d="M0-37 L12-12 L36-6 L18 10 L22 34 L0 19 L-22 34 L-18 10 L-36-6 L-12-12Z" fill="#e2edf9"/>
+    <circle r="15" fill="#d71930" stroke="#fff" stroke-width="4"/><circle r="5" fill="#19283f"/>
+  </g></g>
+  <g transform="translate(754 285)"><g class="kdt-spin-wheel">
+    <circle r="68" fill="#080b12" stroke="#29303d" stroke-width="7"/><circle r="49" fill="#a8b9cb" stroke="#f5f8ff" stroke-width="5"/>
+    <circle r="39" fill="#192b44"/><path d="M0-37 L12-12 L36-6 L18 10 L22 34 L0 19 L-22 34 L-18 10 L-36-6 L-12-12Z" fill="#e2edf9"/>
+    <circle r="15" fill="#d71930" stroke="#fff" stroke-width="4"/><circle r="5" fill="#19283f"/>
+  </g></g>
+</svg></div>
+      <div class="kdt-visual-title">DRIVEN BY<br><b>PRECISION.</b></div>
+      <div class="kdt-visual-footer"><span>PERFORMANCE • SERVICE • TRUST</span><span class="kdt-flag-symbol">▦ ▦ ▦</span></div>
+    </aside>
+  </div>
+</div>
+<!-- Four-second drift scene displayed only after guest selection -->
+<div id="kdt-drift" hidden role="status" aria-live="polite" aria-label="Guest entry: KDT racing car drifting into the workshop">
+  <div class="kdt-drift-stage">
+    <div class="kdt-drift-backlight"></div><div class="kdt-drift-speed"></div>
+    <div class="kdt-drift-copy"><span>🏁 KDT PRESTIGE AUTO</span><h2>THE ROAD<br><em>STARTS HERE.</em></h2><p>Launching your guest experience</p></div>
+    <div class="kdt-drift-track"><div class="kdt-drift-lane"></div><div class="kdt-drift-skid skid-a"></div><div class="kdt-drift-skid skid-b"></div></div>
+    <div class="kdt-drift-smoke smoke-a"></div><div class="kdt-drift-smoke smoke-b"></div><div class="kdt-drift-smoke smoke-c"></div>
+    <div class="kdt-drift-car"><svg viewBox="0 0 980 390" role="img" aria-label="Illustrated KDT racing sports car" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kdt-drift-paint" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#ff6772"/><stop offset=".25" stop-color="#e82036"/><stop offset=".68" stop-color="#b20b21"/><stop offset="1" stop-color="#54091b"/>
+    </linearGradient>
+    <linearGradient id="kdt-drift-window" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#d6ecff"/><stop offset=".2" stop-color="#455775"/><stop offset="1" stop-color="#071222"/>
+    </linearGradient>
+    <linearGradient id="kdt-drift-stripe" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#f9fbff"/><stop offset=".5" stop-color="#e9f2ff"/><stop offset="1" stop-color="#b9c8df"/>
+    </linearGradient>
+    <filter id="kdt-drift-shadow" x="-50%" y="-80%" width="200%" height="270%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <ellipse cx="493" cy="340" rx="392" ry="18" fill="#05080e" opacity=".48" filter="url(#kdt-drift-shadow)"/>
+  <g class="kdt-car-carbody">
+    <path d="M99 232 Q109 213 146 204 L251 192 L344 131 Q377 105 428 102 L613 104 Q681 104 724 148 L793 209 L857 218 Q898 224 908 247 L909 284 Q866 306 810 302 L805 289 L192 289 L171 300 L94 286 Q87 272 99 232Z" fill="url(#kdt-drift-paint)" stroke="#650919" stroke-width="5"/>
+    <path d="M254 192 L354 131 Q385 115 433 113 L605 114 Q670 113 705 156 L758 207Z" fill="url(#kdt-drift-window)" stroke="#ff9da4" stroke-width="5"/>
+    <path d="M443 117 L429 207" fill="none" stroke="#cc132b" stroke-width="12"/>
+    <path d="M440 120 L425 203" fill="none" stroke="#fbe5ea" stroke-width="2.5"/>
+    <path d="M373 137 L306 189 L417 195 L433 121" fill="#a3c8e4" opacity=".22"/>
+    <path d="M468 121 L445 196 L719 199 L665 151 L600 120" fill="#a3c8e4" opacity=".11"/>
+    <path d="M117 235 Q270 226 426 223 Q676 216 890 241" fill="none" stroke="#ffb6bd" stroke-width="7" opacity=".75"/>
+    <path d="M124 270 L887 273 L849 294 L193 293Z" fill="#111f37"/>
+    <path d="M165 248 L641 244 L701 266 L147 266Z" fill="url(#kdt-drift-stripe)"/>
+    <path d="M186 251 L651 249 L682 259 L161 260Z" fill="#0b294f"/>
+    <path d="M190 261 L678 260 L689 265 L179 268Z" fill="#fdfdfd"/>
+    <path d="M153 233 L206 230 L195 241 L124 244Z" fill="#ffe3d0"/>
+    <path d="M827 225 L888 232 L894 243 L835 238Z" fill="#f7f8ff"/>
+    <path d="M877 244 L902 251 L903 267 L869 266Z" fill="#191e28"/>
+    <path d="M858 264 L901 267 L904 278 L854 279Z" fill="#0e1826"/>
+    <path d="M158 203 L171 189 L228 186 L225 195Z" fill="#252c3a"/>
+    <path d="M380 144 L624 142" stroke="#fff" stroke-width="3" opacity=".3"/>
+    <text x="503" y="263" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="900" font-style="italic" text-anchor="middle" letter-spacing="2">KDT</text>
+    <path d="M553 237 L604 231" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M327 233 L361 233" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M724 213 L766 215 L744 225 L726 222Z" fill="#192b42" stroke="#e2e9f4" stroke-width="2"/>
+  </g>
+  <g transform="translate(256 285)"><g class="kdt-spin-wheel">
+    <circle r="68" fill="#080b12" stroke="#29303d" stroke-width="7"/><circle r="49" fill="#a8b9cb" stroke="#f5f8ff" stroke-width="5"/>
+    <circle r="39" fill="#192b44"/><path d="M0-37 L12-12 L36-6 L18 10 L22 34 L0 19 L-22 34 L-18 10 L-36-6 L-12-12Z" fill="#e2edf9"/>
+    <circle r="15" fill="#d71930" stroke="#fff" stroke-width="4"/><circle r="5" fill="#19283f"/>
+  </g></g>
+  <g transform="translate(754 285)"><g class="kdt-spin-wheel">
+    <circle r="68" fill="#080b12" stroke="#29303d" stroke-width="7"/><circle r="49" fill="#a8b9cb" stroke="#f5f8ff" stroke-width="5"/>
+    <circle r="39" fill="#192b44"/><path d="M0-37 L12-12 L36-6 L18 10 L22 34 L0 19 L-22 34 L-18 10 L-36-6 L-12-12Z" fill="#e2edf9"/>
+    <circle r="15" fill="#d71930" stroke="#fff" stroke-width="4"/><circle r="5" fill="#19283f"/>
+  </g></g>
+</svg></div>
+    <div class="kdt-drift-bottom"><span>GUEST MODE</span><div class="kdt-drift-loading"><span></span></div><small>PREPARING YOUR SHOWROOM...</small></div>
   </div>
 </div>
 <!-- Two-second animated cinematic intro. Artwork is embedded, no extra file required. -->
@@ -1641,6 +1884,12 @@ function kdtBackToChoices(){
     document.getElementById('kdt-entry-options').style.display='grid';
     document.getElementById('kdt-mgmt-panel').hidden=true;
     document.getElementById('kdt-mgmt-password').value='';
+    document.getElementById('kdt-mgmt-password').type='password';
+}
+function kdtTogglePassword(){
+    const field=document.getElementById('kdt-mgmt-password');
+    if(!field)return;
+    field.type=field.type==='password'?'text':'password';
 }
 function kdtManagementSignIn(event){
     event.preventDefault();
@@ -1649,8 +1898,33 @@ function kdtManagementSignIn(event){
     document.getElementById('kdt-mgmt-password').value='';
     kdtEnterRole('management');
 }
-function kdtChooseUser(){kdtEnterRole('user');}
+let kdtGuestDriftTimer=null;
+function kdtChooseUser(){
+    // Only Guest gets the 4-second drift. Management still requires the password.
+    if(kdtGuestDriftTimer!==null)return;
+    const entry=document.getElementById('kdt-entry');
+    const drift=document.getElementById('kdt-drift');
+    if(!entry||!drift){kdtEnterRole('user');return;}
+    // Play the existing, original welcome tune during a real user gesture.
+    const withSound=document.getElementById('kdt-intro-sound')?.checked;
+    if(withSound)kdtPlayIntroAudio();
+    drift.hidden=false;
+    drift.classList.remove('kdt-drift-active');
+    void drift.offsetWidth; // Restart CSS animations on repeated Guest visits.
+    drift.classList.add('kdt-drift-active');
+    entry.hidden=true;
+    kdtGuestDriftTimer=window.setTimeout(()=>{
+        drift.hidden=true;
+        drift.classList.remove('kdt-drift-active');
+        kdtGuestDriftTimer=null;
+        kdtEnterRole('user',true);
+    },4000);
+}
+
 function kdtChangeRole(){
+    if(kdtGuestDriftTimer!==null){clearTimeout(kdtGuestDriftTimer);kdtGuestDriftTimer=null;}
+    const drift=document.getElementById('kdt-drift');
+    if(drift){drift.hidden=true;drift.classList.remove('kdt-drift-active');}
     kdtCurrentRole=null;
     document.body.classList.remove('kdt-public','kdt-management');
     document.body.classList.add('kdt-role-unset');
@@ -1660,14 +1934,14 @@ function kdtChangeRole(){
     document.getElementById('kdt-entry').hidden=false;
     document.getElementById('kdt-mode-button').style.display='none';
 }
-function kdtEnterRole(role){
+function kdtEnterRole(role,skipSound=false){
     if(!['management','user'].includes(role))return;
     kdtCurrentRole=role;
     const soundEnabled=document.getElementById('kdt-intro-sound').checked;
     document.getElementById('kdt-entry').hidden=true;
     // The boot animation already played at launch; do not show it twice.
     // Mobile browsers allow the existing two-second melody only after this tap.
-    if(soundEnabled)kdtPlayIntroAudio();
+    if(soundEnabled && !skipSound)kdtPlayIntroAudio();
     document.body.classList.remove('kdt-role-unset','kdt-public','kdt-management');
     document.body.classList.add(role==='management'?'kdt-management':'kdt-public');
     const mode=document.getElementById('kdt-mode-button');
