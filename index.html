@@ -394,7 +394,7 @@ body.kdt-public #kdt-public-hero{display:block!important}
 #kdt-install-invite small{display:block;color:#e5ebf4;font-size:11px;line-height:1.6;margin-top:3px}
 #kdt-install-action{display:flex;justify-content:center;align-items:center;gap:9px;flex:0 0 auto;min-height:46px;padding:13px 17px;color:#11213b;background:#ffcf63;border-radius:12px;font-weight:950;font-size:12px;letter-spacing:.3px;cursor:pointer;border:1px solid #fff6;box-shadow:0 8px 24px #0307136b;transition:transform .18s,background .18s}
 #kdt-install-action:hover,#kdt-install-action:focus-visible{background:#ffe49b;transform:translateY(-2px);outline:2px solid #fff;outline-offset:2px}
-body:not(.kdt-public) #kdt-install-invite,body.kdt-app-installed #kdt-install-invite{display:none!important}
+body:not(.kdt-public) #kdt-install-invite{display:none!important}
 #kdt-install-modal{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif;position:fixed;inset:0;z-index:310;display:flex;align-items:center;justify-content:center;padding:clamp(12px,4vw,24px);background:#061020d9;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow-y:auto;color:#111d32}
 #kdt-install-modal[hidden],#kdt-install-modal [hidden]{display:none!important}
 #kdt-install-modal,#kdt-install-modal *{box-sizing:border-box}
@@ -420,6 +420,36 @@ body:not(.kdt-public) #kdt-install-invite,body.kdt-app-installed #kdt-install-in
 .kdt-install-done{flex:1 1 140px;min-height:45px;color:#fff;background:#0e1f37;border-radius:12px;font-size:12px;font-weight:900;cursor:pointer}
 .kdt-install-native{flex:1 1 180px;min-height:45px;color:#112036;background:#ffce63;border-radius:12px;font-size:12px;font-weight:950;cursor:pointer}
 @media(max-width:520px){#kdt-install-invite{align-items:stretch;padding:14px;gap:12px}#kdt-install-action{width:100%;flex:1 1 100%;min-height:46px}#kdt-install-invite .kdt-install-invite-lead{flex-basis:100%}.kdt-install-head{padding:17px 17px 0}.kdt-install-content{padding:16px 17px 17px}.kdt-install-panel{border-radius:21px;max-height:calc(100dvh - 20px)}.kdt-install-steps li{padding:10px}}
+
+/* KDT 3-PLATFORM INSTALL CENTER — responsive Guest button always accessible */
+.kdt-install-platforms{display:grid;grid-template-columns:1fr;gap:10px;margin:17px 0 14px}
+.kdt-install-platform{display:flex;align-items:center;gap:14px;width:100%;padding:14px;border:1px solid #dee6f1;border-radius:15px;background:#f8fafc;color:#15243a;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,transform .2s;min-height:67px}
+.kdt-install-platform:hover,.kdt-install-platform:focus-visible{background:#fff7e8;border-color:#f4ba42;transform:translateY(-1px);outline:2px solid transparent}
+.kdt-install-platform:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.kdt-install-platform[aria-pressed="true"]{border:2px solid #e1273b;background:#fff0ef;box-shadow:0 4px 15px #cf2c2c14}
+.kdt-install-platform-icon{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(130deg,#14253f,#344d6d);font-size:19px}
+.kdt-install-platform-android .kdt-install-platform-icon{background:linear-gradient(135deg,#008e5b,#12ba78)}
+.kdt-install-platform-ios .kdt-install-platform-icon{background:linear-gradient(135deg,#d52b43,#f05a69)}
+.kdt-install-platform-label{min-width:0;flex:1;display:grid;gap:4px}
+.kdt-install-platform-label strong{font-size:13px;line-height:1.2;color:#13233b}
+.kdt-install-platform-label small{font-size:11px;color:#63748a;line-height:1.4}
+.kdt-install-platform .kdt-install-chevron{color:#8290a3;font-size:12px}
+#kdt-install-result{font-size:12px;line-height:1.6;color:#42536a;background:#f2f6fc;border:1px solid #dce5f0;border-radius:12px;padding:11px 13px;margin:5px 0 14px}
+#kdt-install-result[hidden]{display:none!important}
+#kdt-install-guidance[hidden]{display:none!important}
+#kdt-install-guidance{margin-top:11px;padding-top:14px;border-top:1px solid #e3e8f0}
+#kdt-install-guidance h3{font-weight:900;font-size:14px;margin:0 0 12px;color:#16253b}
+#kdt-install-invite{max-width:100%}
+@media(max-width:640px){
+  body.kdt-public #kdt-install-invite{position:fixed!important;left:12px;right:12px;bottom:calc(86px + env(safe-area-inset-bottom,0px));width:auto;max-width:none;z-index:82;display:flex!important;justify-content:center;align-items:center;margin:0;padding:0;border:0;box-shadow:none;background:transparent;pointer-events:none}
+  body.kdt-public #kdt-install-invite .kdt-install-invite-lead{display:none!important}
+  body.kdt-public #kdt-install-action{pointer-events:auto;width:min(100%,490px);min-height:51px;flex:0 0 auto;padding:13px 16px;border-radius:15px;font-size:13px;box-shadow:0 11px 26px #02081488,0 0 0 2px #fff9;background:linear-gradient(110deg,#f8b837,#ffe188);color:#102038}
+  #kdt-install-modal{padding:10px 8px}
+  .kdt-install-platform{padding:11px 12px;min-height:59px;gap:10px}
+  .kdt-install-platform-icon{width:39px;height:39px}
+  .kdt-install-panel{width:100%;max-height:calc(100dvh - 20px);border-radius:19px}
+}
+
 /* ===== END GUEST INSTALL HELPER ===== */
 
 /* ===== END OF LOGIN UPGRADE ===== */
@@ -585,8 +615,15 @@ body:not(.kdt-public) #kdt-install-invite,body.kdt-app-installed #kdt-install-in
       <button class="kdt-install-close" type="button" onclick="kdtCloseInstallGuide()" aria-label="Close installation guide">&times;</button>
     </div>
     <div class="kdt-install-content">
-      <h2 id="kdt-install-title">Install KDT on your phone</h2>
-      <p class="kdt-install-intro">Open the workshop quickly from your Home Screen. Choose the steps for your device below.</p>
+      <h2 id="kdt-install-title">Install the KDT App</h2>
+      <p class="kdt-install-intro">Choose your device. If your browser supports installation, it will ask for your approval. Otherwise, follow the simple steps shown below.</p>
+      <div class="kdt-install-platforms" aria-label="Choose installation device">
+        <button id="kdt-install-choice-desktop" class="kdt-install-platform" type="button" aria-pressed="false" onclick="kdtSelectInstallPlatform('desktop')"><span class="kdt-install-platform-icon"><i class="fa-solid fa-laptop" aria-hidden="true"></i></span><span class="kdt-install-platform-label"><strong>Install on Windows / macOS</strong><small>Desktop: Chrome, Edge or Safari</small></span><i class="fa-solid fa-chevron-right kdt-install-chevron" aria-hidden="true"></i></button>
+        <button id="kdt-install-choice-android" class="kdt-install-platform kdt-install-platform-android" type="button" aria-pressed="false" onclick="kdtSelectInstallPlatform('android')"><span class="kdt-install-platform-icon"><i class="fa-brands fa-android" aria-hidden="true"></i></span><span class="kdt-install-platform-label"><strong>Install on Android</strong><small>Use Chrome's app-install option</small></span><i class="fa-solid fa-chevron-right kdt-install-chevron" aria-hidden="true"></i></button>
+        <button id="kdt-install-choice-ios" class="kdt-install-platform kdt-install-platform-ios" type="button" aria-pressed="false" onclick="kdtSelectInstallPlatform('ios')"><span class="kdt-install-platform-icon"><i class="fa-brands fa-apple" aria-hidden="true"></i></span><span class="kdt-install-platform-label"><strong>Install on iPhone / iPad (iOS)</strong><small>Safari → Share → Add to Home Screen</small></span><i class="fa-solid fa-chevron-right kdt-install-chevron" aria-hidden="true"></i></button>
+      </div>
+      <p id="kdt-install-result" role="status" aria-live="polite" hidden></p>
+      <div id="kdt-install-guidance" hidden><h3>Installation steps</h3>
       <section id="kdt-install-ios" hidden>
         <div class="kdt-install-device-tag"><i class="fa-brands fa-apple" aria-hidden="true"></i> iPhone / iPad</div>
         <ol class="kdt-install-steps">
@@ -610,10 +647,11 @@ body:not(.kdt-public) #kdt-install-invite,body.kdt-app-installed #kdt-install-in
       </section>
       <section id="kdt-install-desktop" hidden>
         <div class="kdt-install-device-tag"><i class="fa-solid fa-laptop" aria-hidden="true"></i> Computer / Other Browser</div>
-        <ol class="kdt-install-steps"><li><span>Open this website in <strong>Chrome or Microsoft Edge</strong>.</span></li><li><span>Look for an <strong>Install</strong> icon near the address bar, or open the browser menu.</span></li><li><span>Choose <strong>Install</strong> if available. Otherwise, bookmark the website for quick access.</span></li></ol>
+        <ol class="kdt-install-steps"><li><span>Open the KDT website in <strong>Chrome or Microsoft Edge</strong> on Windows or Mac.</span></li><li><span>Look for the <strong>Install</strong> icon near the address bar. In Edge, try <strong>⋯ → Apps → Install this site as an app</strong> (menu wording can vary).</span></li><li><span>Approve the browser prompt. On a Mac, you can also use <strong>Safari → File → Add to Dock</strong> (if supported).</span></li></ol>
       </section>
-      <section id="kdt-install-already" hidden><div class="kdt-install-device-tag"><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Already Installed</div><p class="kdt-install-intro">You're already using the installed KDT Prestige Auto app. Enjoy the workshop experience!</p></section>
-      <div class="kdt-install-footer"><button id="kdt-install-native" class="kdt-install-native" type="button" hidden onclick="kdtInstallApp()"><i class="fa-solid fa-download" aria-hidden="true"></i> Install Now</button><button class="kdt-install-done" type="button" onclick="kdtCloseInstallGuide()">Got it</button></div>
+      <section id="kdt-install-already" hidden><div class="kdt-install-device-tag"><i class="fa-solid fa-check-circle" aria-hidden="true"></i> Already Installed</div><p class="kdt-install-intro">You are already opening KDT as an installed app. To install on another device, open the KDT website there and choose its platform.</p></section>
+      </div>
+      <div class="kdt-install-footer"><button class="kdt-install-done" type="button" onclick="kdtCloseInstallGuide()">Close guide</button></div>
     </div>
   </div>
 </div>
@@ -1343,8 +1381,8 @@ body:not(.kdt-public) #kdt-install-invite,body.kdt-app-installed #kdt-install-in
        <h2>Precision care.<br><span style="color:#ff4f66">Every drive.</span></h2>
        <p>Quality automotive servicing, maintenance and professional workshop care in Iskandar Puteri, Johor. Explore our work or get in touch to arrange a visit.</p>
        <div id="kdt-install-invite" aria-label="Install KDT Prestige Auto application">
-         <div class="kdt-install-invite-lead"><span class="kdt-install-invite-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></span><span><strong>Take KDT wherever you go.</strong><small>Add our workshop app to your phone's Home Screen for quick access.</small></span></div>
-         <button id="kdt-install-action" type="button" onclick="kdtInstallApp()"><i class="fa-solid fa-download" aria-hidden="true"></i> Install App <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+         <div class="kdt-install-invite-lead"><span class="kdt-install-invite-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></span><span><strong>KDT on every device.</strong><small>Install the workshop app on desktop, Android or iPhone.</small></span></div>
+         <button id="kdt-install-action" type="button" onclick="kdtOpenInstallGuide()"><i class="fa-solid fa-download" aria-hidden="true"></i> Install App <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
        </div>
        <div class="kdt-hero-actions"><button type="button" onclick="switchModule('gallery')"><i class="fa-solid fa-images"></i> Explore Gallery</button><button type="button" onclick="switchModule('contact')"><i class="fa-solid fa-calendar-check"></i> Contact Workshop</button></div>
       </div>
@@ -1951,16 +1989,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 else kdtStartCinematicIntro();
 
 const kdtSocialIcons = {instagram:'fa-brands fa-instagram',facebook:'fa-brands fa-facebook-f',tiktok:'fa-brands fa-tiktok',youtube:'fa-brands fa-youtube',whatsapp:'fa-brands fa-whatsapp',website:'fa-solid fa-globe',other:'fa-solid fa-link'};
-// ===== GUEST INSTALL APP: use native PWA prompt when available; show iOS/Android guidance otherwise. =====
+// ===== GUEST INSTALL CENTER: one always-visible Guest button; native prompt requires user approval. =====
 let kdtDeferredInstallPrompt=null;
+let kdtInstallLastFocus=null;
 function kdtIsInstalled(){
-    return window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches || navigator.standalone===true;
+    return (window.matchMedia && (window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches)) || navigator.standalone===true;
 }
 function kdtUpdateInstallUI(){
-    const installed=kdtIsInstalled();
-    document.body.classList.toggle('kdt-app-installed',installed);
-    const nativeButton=document.getElementById('kdt-install-native');
-    if(nativeButton)nativeButton.hidden=installed || !kdtDeferredInstallPrompt;
+    document.body.classList.toggle('kdt-app-installed',Boolean(kdtIsInstalled()));
 }
 window.addEventListener('beforeinstallprompt',event=>{
     event.preventDefault();
@@ -1969,52 +2005,122 @@ window.addEventListener('beforeinstallprompt',event=>{
 });
 window.addEventListener('appinstalled',()=>{
     kdtDeferredInstallPrompt=null;
-    kdtCloseInstallGuide();
+    kdtShowInstallMessage('KDT Prestige Auto was installed successfully. Open it from your Home Screen or app list.');
     kdtUpdateInstallUI();
 });
+function kdtInstallPlatformForDevice(){
+    const ua=navigator.userAgent||'';
+    if(/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel' && navigator.maxTouchPoints>1))return 'ios';
+    if(/Android/i.test(ua))return 'android';
+    return 'desktop';
+}
+function kdtShowInstallMessage(message){
+    const el=document.getElementById('kdt-install-result');
+    if(!el)return;
+    el.textContent=message;
+    el.hidden=!message;
+}
+// On small screens the single Install button floats above the bottom navigation;
+// move it outside the hero so it is never clipped by the hero's overflow setting.
+function kdtPlaceInstallButton(){
+    const card=document.getElementById('kdt-install-invite');
+    const hero=document.getElementById('kdt-public-hero');
+    if(!card||!hero)return;
+    if(window.matchMedia('(max-width:640px)').matches){
+        if(card.parentElement!==document.body)document.body.appendChild(card);
+    }else if(card.parentElement!==hero){
+        hero.insertBefore(card,hero.querySelector('.kdt-hero-actions'));
+    }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',kdtPlaceInstallButton,{once:true});
+else kdtPlaceInstallButton();
+window.addEventListener('resize',kdtPlaceInstallButton,{passive:true});
 function kdtCloseInstallGuide(){
     const modal=document.getElementById('kdt-install-modal');
     if(modal)modal.hidden=true;
-    const source=document.getElementById('kdt-install-action');
-    if(source && kdtCurrentRole==='user')source.focus({preventScroll:true});
+    if(kdtInstallLastFocus && kdtInstallLastFocus.isConnected)kdtInstallLastFocus.focus({preventScroll:true});
 }
 function kdtOpenInstallGuide(){
     const modal=document.getElementById('kdt-install-modal');
     if(!modal)return;
-    const ua=navigator.userAgent||'';
-    const apple=/iPhone|iPad|iPod/i.test(ua) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
-    const android=/Android/i.test(ua);
-    const safari=/Safari/i.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua);
-    const installed=kdtIsInstalled();
-    const sections={ios:document.getElementById('kdt-install-ios'),android:document.getElementById('kdt-install-android'),desktop:document.getElementById('kdt-install-desktop'),already:document.getElementById('kdt-install-already')};
-    Object.values(sections).forEach(element=>{if(element)element.hidden=true;});
-    const section=installed?'already':apple?'ios':android?'android':'desktop';
-    if(sections[section])sections[section].hidden=false;
-    const note=document.getElementById('kdt-ios-browser-note');
-    if(note)note.hidden=safari;
-    kdtUpdateInstallUI();
+    kdtInstallLastFocus=document.activeElement;
+    kdtPlaceInstallButton();
     modal.hidden=false;
-    const close=modal.querySelector('.kdt-install-close');
-    if(close)close.focus({preventScroll:true});
+    const guide=document.getElementById('kdt-install-guidance');
+    if(guide)guide.hidden=true;
+    ['desktop','android','ios'].forEach(kind=>{
+        document.getElementById('kdt-install-choice-'+kind)?.setAttribute('aria-pressed','false');
+    });
+    ['ios','android','desktop','already'].forEach(kind=>{
+        const section=document.getElementById('kdt-install-'+kind);
+        if(section)section.hidden=true;
+    });
+    kdtShowInstallMessage('');
+    const detected=kdtInstallPlatformForDevice();
+    const recommended=document.getElementById('kdt-install-choice-'+detected);
+    if(recommended)recommended.focus({preventScroll:true});
 }
-async function kdtInstallApp(){
-    if(kdtIsInstalled()){kdtOpenInstallGuide();return;}
-    if(kdtDeferredInstallPrompt){
-        const event=kdtDeferredInstallPrompt;
-        kdtDeferredInstallPrompt=null;
-        kdtUpdateInstallUI();
-        try{
-            // Must be invoked directly after the user's Install button tap.
-            await event.prompt();
-            const choice=await event.userChoice;
-            if(choice?.outcome==='accepted')kdtCloseInstallGuide();
-        }catch(error){console.warn('Browser install prompt unavailable:',error);kdtOpenInstallGuide();}
+// Called directly by one of the three platform buttons (a genuine user gesture).
+async function kdtSelectInstallPlatform(platform){
+    if(!['desktop','android','ios'].includes(platform))return;
+    ['desktop','android','ios'].forEach(kind=>{
+        document.getElementById('kdt-install-choice-'+kind)?.setAttribute('aria-pressed',String(platform===kind));
+    });
+    const guide=document.getElementById('kdt-install-guidance');
+    if(guide)guide.hidden=false;
+    ['ios','android','desktop','already'].forEach(kind=>{
+        const section=document.getElementById('kdt-install-'+kind);
+        if(section)section.hidden=kind!==(kdtIsInstalled()?'already':platform);
+    });
+    const ua=navigator.userAgent||'';
+    const iosSafari=/Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua);
+    const safariNote=document.getElementById('kdt-ios-browser-note');
+    if(safariNote)safariNote.hidden=iosSafari && kdtInstallPlatformForDevice()==='ios';
+    if(kdtIsInstalled()){
+        kdtShowInstallMessage('This device is already running the installed KDT app. To install it on another device, open the website on that device.');
         return;
     }
-    kdtOpenInstallGuide();
+    if(platform==='ios'){
+        kdtShowInstallMessage('iOS does not allow websites to automatically open the Add to Home Screen prompt. Follow the Safari steps below.');
+        return;
+    }
+    if(platform!==kdtInstallPlatformForDevice()){
+        kdtShowInstallMessage('Open this website on the selected device to install it there. The steps for that device are shown below.');
+        return;
+    }
+    // Use the modern Web Install API where supported, or the one-time Chromium prompt.
+    // Both require the visitor's explicit approval. Do not claim installation before the browser reports it.
+    try{
+        if(typeof navigator.install==='function' && window.isSecureContext){
+            kdtShowInstallMessage('Your browser is opening the installation confirmation. Please approve if you wish to install.');
+            const pending=navigator.install(); // Must be called in the click gesture.
+            await pending;
+            kdtShowInstallMessage('The browser accepted the installation or opened an existing app. Check your applications.');
+            return;
+        }
+        if(kdtDeferredInstallPrompt){
+            const event=kdtDeferredInstallPrompt;
+            kdtDeferredInstallPrompt=null; // browser prompts are single-use
+            kdtShowInstallMessage('Please approve the installation in the browser prompt.');
+            const result=event.prompt(); // Must be called in the click gesture.
+            const promptResult=await result;
+            const choice=promptResult && promptResult.outcome?promptResult:await event.userChoice;
+            kdtShowInstallMessage(choice?.outcome==='accepted'?'Installation approved! Check your Home Screen or applications.':'Installation was cancelled. You can also use the browser steps below.');
+            return;
+        }
+    }catch(err){
+        console.warn('KDT app install not available:',err);
+        kdtShowInstallMessage('The browser could not start installation. Please follow the steps below.');
+        return;
+    }
+    kdtShowInstallMessage('Your browser has not offered an automatic installation prompt. Follow the steps below.');
 }
+// Backwards-compatible alias for any saved buttons outside the new install center.
+function kdtInstallApp(){kdtOpenInstallGuide();}
 window.addEventListener('keydown',event=>{
-    if(event.key==='Escape' && !document.getElementById('kdt-install-modal')?.hidden)kdtCloseInstallGuide();
+    const modal=document.getElementById('kdt-install-modal');
+    if(!modal||modal.hidden)return;
+    if(event.key==='Escape')kdtCloseInstallGuide();
 });
 // ===== END GUEST INSTALL APP =====
 
