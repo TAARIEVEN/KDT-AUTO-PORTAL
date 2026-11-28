@@ -387,14 +387,6 @@ body.kdt-public #kdt-public-hero{display:block!important}
 @media(prefers-reduced-motion:reduce){#kdt-entry .kdt-login-showcar,#kdt-entry .kdt-login-showcar .kdt-spin-wheel{animation:none!important}#kdt-drift.kdt-drift-active .kdt-drift-car{animation:kdt-car-drift 4s ease-in-out both}#kdt-drift.kdt-drift-active .kdt-drift-speed{animation:none!important}}
 
 /* ===== KDT GUEST INSTALL HELPER (Android + iPhone) ===== */
-#kdt-install-invite{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:20px 0 3px;padding:17px 19px;border:1px solid #ffffff3a;border-radius:19px;background:linear-gradient(115deg,#243f5aab,#ffffff0c 70%);box-shadow:inset 0 1px 0 #ffffff25;position:relative;z-index:1}
-#kdt-install-invite .kdt-install-invite-lead{display:flex;align-items:center;gap:12px;min-width:0;flex:1 1 170px}
-#kdt-install-invite .kdt-install-invite-icon{width:48px;height:48px;flex:none;border-radius:13px;background:#f6c85c;color:#142039;display:grid;place-items:center;font-size:22px;box-shadow:0 7px 22px #0004}
-#kdt-install-invite strong{display:block;color:#fff;font-size:15px;font-weight:950;line-height:1.25}
-#kdt-install-invite small{display:block;color:#e5ebf4;font-size:11px;line-height:1.6;margin-top:3px}
-#kdt-install-action{display:flex;justify-content:center;align-items:center;gap:9px;flex:0 0 auto;min-height:46px;padding:13px 17px;color:#11213b;background:#ffcf63;border-radius:12px;font-weight:950;font-size:12px;letter-spacing:.3px;cursor:pointer;border:1px solid #fff6;box-shadow:0 8px 24px #0307136b;transition:transform .18s,background .18s}
-#kdt-install-action:hover,#kdt-install-action:focus-visible{background:#ffe49b;transform:translateY(-2px);outline:2px solid #fff;outline-offset:2px}
-body:not(.kdt-public) #kdt-install-invite{display:none!important}
 #kdt-install-modal{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif;position:fixed;inset:0;z-index:310;display:flex;align-items:center;justify-content:center;padding:clamp(12px,4vw,24px);background:#061020d9;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow-y:auto;color:#111d32}
 #kdt-install-modal[hidden],#kdt-install-modal [hidden]{display:none!important}
 #kdt-install-modal,#kdt-install-modal *{box-sizing:border-box}
@@ -419,7 +411,7 @@ body:not(.kdt-public) #kdt-install-invite{display:none!important}
 .kdt-install-footer{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .kdt-install-done{flex:1 1 140px;min-height:45px;color:#fff;background:#0e1f37;border-radius:12px;font-size:12px;font-weight:900;cursor:pointer}
 .kdt-install-native{flex:1 1 180px;min-height:45px;color:#112036;background:#ffce63;border-radius:12px;font-size:12px;font-weight:950;cursor:pointer}
-@media(max-width:520px){#kdt-install-invite{align-items:stretch;padding:14px;gap:12px}#kdt-install-action{width:100%;flex:1 1 100%;min-height:46px}#kdt-install-invite .kdt-install-invite-lead{flex-basis:100%}.kdt-install-head{padding:17px 17px 0}.kdt-install-content{padding:16px 17px 17px}.kdt-install-panel{border-radius:21px;max-height:calc(100dvh - 20px)}.kdt-install-steps li{padding:10px}}
+@media(max-width:520px){.kdt-install-head{padding:17px 17px 0}.kdt-install-content{padding:16px 17px 17px}.kdt-install-panel{border-radius:21px;max-height:calc(100dvh - 20px)}.kdt-install-steps li{padding:10px}}
 
 /* KDT 3-PLATFORM INSTALL CENTER — responsive Guest button always accessible */
 .kdt-install-platforms{display:grid;grid-template-columns:1fr;gap:10px;margin:17px 0 14px}
@@ -439,15 +431,28 @@ body:not(.kdt-public) #kdt-install-invite{display:none!important}
 #kdt-install-guidance[hidden]{display:none!important}
 #kdt-install-guidance{margin-top:11px;padding-top:14px;border-top:1px solid #e3e8f0}
 #kdt-install-guidance h3{font-weight:900;font-size:14px;margin:0 0 12px;color:#16253b}
-#kdt-install-invite{max-width:100%}
+/* Compact, non-floating install shortcut in the top navigation bar. */
+#kdt-header-brand{flex:1 1 auto;min-width:0}
+#kdt-header-brand>div:last-child{min-width:0}
+#kdt-header-brand h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#kdt-header-tools{display:flex;align-items:center;gap:7px;margin-left:auto;flex:0 0 auto;min-width:0}
+#kdt-header-tools #kdt-install-action{position:static!important;z-index:auto!important;display:inline-flex;align-items:center;justify-content:center;gap:6px;width:auto!important;min-height:32px!important;padding:7px 11px!important;border-radius:999px!important;background:#ffcf63!important;color:#102038!important;font-size:11px!important;font-weight:900;letter-spacing:0!important;white-space:nowrap;line-height:1!important;border:1px solid #eab54e!important;box-shadow:none!important;transform:none!important;cursor:pointer}
+#kdt-header-tools #kdt-install-action:hover,#kdt-header-tools #kdt-install-action:focus-visible{background:#ffe6a0!important;outline:2px solid #d32337;outline-offset:2px}
+body:not(.kdt-public) #kdt-header-tools #kdt-install-action{display:none!important}
 @media(max-width:640px){
-  body.kdt-public #kdt-install-invite{position:fixed!important;left:12px;right:12px;bottom:calc(86px + env(safe-area-inset-bottom,0px));width:auto;max-width:none;z-index:82;display:flex!important;justify-content:center;align-items:center;margin:0;padding:0;border:0;box-shadow:none;background:transparent;pointer-events:none}
-  body.kdt-public #kdt-install-invite .kdt-install-invite-lead{display:none!important}
-  body.kdt-public #kdt-install-action{pointer-events:auto;width:min(100%,490px);min-height:51px;flex:0 0 auto;padding:13px 16px;border-radius:15px;font-size:13px;box-shadow:0 11px 26px #02081488,0 0 0 2px #fff9;background:linear-gradient(110deg,#f8b837,#ffe188);color:#102038}
   #kdt-install-modal{padding:10px 8px}
   .kdt-install-platform{padding:11px 12px;min-height:59px;gap:10px}
   .kdt-install-platform-icon{width:39px;height:39px}
   .kdt-install-panel{width:100%;max-height:calc(100dvh - 20px);border-radius:19px}
+  #kdt-header-tools{gap:5px}
+  #kdt-header-tools #kdt-install-action{min-height:29px!important;padding:6px 8px!important;font-size:10px!important}
+}
+@media(max-width:375px){
+  #kdt-header-brand{gap:5px!important}
+  #kdt-header-brand h1{font-size:10px!important}
+  #header-subtitle{font-size:7px!important}
+  #kdt-header-tools #kdt-install-action{padding:6px 7px!important}
+  #kdt-header-tools #kdt-mode-button{padding:5px!important;max-width:65px!important}
 }
 
 /* ===== END GUEST INSTALL HELPER ===== */
@@ -700,7 +705,7 @@ body:not(.kdt-public) #kdt-install-invite{display:none!important}
     <!-- STICKY TOP ACTION BAR -->
     <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
-            <div class="flex items-center gap-3">
+            <div id="kdt-header-brand" class="flex items-center gap-3">
                 <div id="header-icon-box" class="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center text-white font-bold text-lg shadow-md transition-colors">
                     <i id="header-icon" class="fa-solid fa-wrench"></i>
                 </div>
@@ -710,7 +715,10 @@ body:not(.kdt-public) #kdt-install-invite{display:none!important}
                 </div>
             </div>
 
-            <button id="kdt-mode-button" onclick="kdtChangeRole()" type="button" title="Switch between visitor and management" style="display:none"><i class="fa-solid fa-right-left"></i> <span id="kdt-mode-label">MODE</span></button>
+            <div id="kdt-header-tools">
+                <button id="kdt-install-action" type="button" onclick="kdtOpenInstallGuide()" title="Install KDT Prestige Auto" aria-label="Install KDT Prestige Auto app"><i class="fa-solid fa-download" aria-hidden="true"></i><span>Install</span></button>
+                <button id="kdt-mode-button" onclick="kdtChangeRole()" type="button" title="Switch between visitor and management" style="display:none"><i class="fa-solid fa-right-left"></i> <span id="kdt-mode-label">MODE</span></button>
+            </div>
             <div id="top-action-buttons" class="flex items-center gap-2">
                 <button onclick="handleCloudSave()" class="px-3 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-xs transition shadow flex items-center gap-1.5">
                     <i class="fa-solid fa-cloud-arrow-up"></i> <span class="hidden sm:inline">Save to DB</span>
@@ -1380,10 +1388,6 @@ body:not(.kdt-public) #kdt-install-invite{display:none!important}
        <div class="kdt-overline" style="color:#ff9e72"><i class="fa-solid fa-flag-checkered"></i> WELCOME TO KDT PRESTIGE AUTO</div>
        <h2>Precision care.<br><span style="color:#ff4f66">Every drive.</span></h2>
        <p>Quality automotive servicing, maintenance and professional workshop care in Iskandar Puteri, Johor. Explore our work or get in touch to arrange a visit.</p>
-       <div id="kdt-install-invite" aria-label="Install KDT Prestige Auto application">
-         <div class="kdt-install-invite-lead"><span class="kdt-install-invite-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></span><span><strong>KDT on every device.</strong><small>Install the workshop app on desktop, Android or iPhone.</small></span></div>
-         <button id="kdt-install-action" type="button" onclick="kdtOpenInstallGuide()"><i class="fa-solid fa-download" aria-hidden="true"></i> Install App <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
-       </div>
        <div class="kdt-hero-actions"><button type="button" onclick="switchModule('gallery')"><i class="fa-solid fa-images"></i> Explore Gallery</button><button type="button" onclick="switchModule('contact')"><i class="fa-solid fa-calendar-check"></i> Contact Workshop</button></div>
       </div>
         <div class="bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-xl text-center space-y-6 relative overflow-hidden">
@@ -2020,21 +2024,6 @@ function kdtShowInstallMessage(message){
     el.textContent=message;
     el.hidden=!message;
 }
-// On small screens the single Install button floats above the bottom navigation;
-// move it outside the hero so it is never clipped by the hero's overflow setting.
-function kdtPlaceInstallButton(){
-    const card=document.getElementById('kdt-install-invite');
-    const hero=document.getElementById('kdt-public-hero');
-    if(!card||!hero)return;
-    if(window.matchMedia('(max-width:640px)').matches){
-        if(card.parentElement!==document.body)document.body.appendChild(card);
-    }else if(card.parentElement!==hero){
-        hero.insertBefore(card,hero.querySelector('.kdt-hero-actions'));
-    }
-}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',kdtPlaceInstallButton,{once:true});
-else kdtPlaceInstallButton();
-window.addEventListener('resize',kdtPlaceInstallButton,{passive:true});
 function kdtCloseInstallGuide(){
     const modal=document.getElementById('kdt-install-modal');
     if(modal)modal.hidden=true;
@@ -2044,7 +2033,6 @@ function kdtOpenInstallGuide(){
     const modal=document.getElementById('kdt-install-modal');
     if(!modal)return;
     kdtInstallLastFocus=document.activeElement;
-    kdtPlaceInstallButton();
     modal.hidden=false;
     const guide=document.getElementById('kdt-install-guidance');
     if(guide)guide.hidden=true;
